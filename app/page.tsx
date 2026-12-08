@@ -39,7 +39,7 @@ export default function Home() {
               <Link href="/contact" className="inline-flex items-center gap-2 rounded-xl border border-white/20 bg-white/5 px-6 py-3.5 font-semibold text-white transition duration-300 hover:-translate-y-1 hover:border-cyan-300/60 hover:bg-white/10 focus:outline-none focus:ring-2 focus:ring-cyan-200">
                 <Mail size={18} /> Contact me
               </Link>
-              <a href="/CV.pdf" target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-2 rounded-xl px-4 py-3.5 font-medium text-slate-300 transition hover:text-white">
+              <a href="/Suhail_Ahmed_Aamro_Resume_Updated.pdf" target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-2 rounded-xl px-4 py-3.5 font-medium text-slate-300 transition hover:text-white">
                 <Download size={18} /> View CV
               </a>
             </div>
