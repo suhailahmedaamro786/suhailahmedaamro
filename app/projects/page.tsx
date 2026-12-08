@@ -45,7 +45,7 @@ const projects = [
     category: "Restaurant / E-Commerce",
     liveUrl: "https://d-pizza.vercel.app/",
     githubUrl: "https://github.com/suhailahmedaamro786/dinesmooth-vibes",
-    image: null,
+    image: "/d-pizza-hero.jpg",
   },
   {
     title: "NPSD School ERP",
