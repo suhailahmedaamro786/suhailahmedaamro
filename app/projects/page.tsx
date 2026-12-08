@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { ExternalLink, Github } from "lucide-react";
+import { ExternalLink } from "lucide-react";
 import Image from "next/image";
 
 export const metadata: Metadata = {
@@ -13,6 +13,14 @@ export const metadata: Metadata = {
 };
 
 const projects = [
+  {
+    title: "D-Pizza — Online Restaurant Website",
+    description: "Restaurant website showcasing menu categories and helping customers place orders through WhatsApp, without forcing customers to create accounts.",
+    tech: ["Next.js", "React", "Sanity CMS", "WhatsApp"],
+    category: "Restaurant / E-Commerce",
+    liveUrl: "https://www.d-pizza.shop/",
+    image: "/image.png",
+  },
   {
     title: "Education Hub",
     description: "Educational platform bringing learning resources, articles and job or internship opportunities together in one accessible website.",
@@ -35,7 +43,6 @@ const projects = [
     tech: ["Next.js", "TypeScript", "Tailwind CSS", "Supabase", "PostgreSQL", "AI Voice Assistant"],
     category: "Healthcare / Education Platform",
     liveUrl: "https://aspire-health-international.vercel.app/",
-    githubUrl: "https://github.com/suhailahmedaamro786/Aspire-Health-International-",
     image: "/aspire-health-ai-guide.jpeg",
   },
   {
@@ -44,25 +51,15 @@ const projects = [
     tech: ["React 19", "TypeScript", "Tailwind CSS", "Vite", "WhatsApp"],
     category: "E-Commerce / Retail",
     liveUrl: "https://perfume-two-sigma.vercel.app/",
-    githubUrl: "https://github.com/suhailahmedaamro786/Perfume-",
     image: "/sk-perfumes.jpg",
   },
-  {
-    title: "D-Pizza — Online Restaurant Website",
-    description: "Restaurant website showcasing menu categories and helping customers place orders through WhatsApp, without forcing customers to create accounts.",
-    tech: ["Next.js", "React", "Sanity CMS", "WhatsApp"],
-    category: "Restaurant / E-Commerce",
-    liveUrl: "https://www.d-pizza.shop/",
-    githubUrl: "https://github.com/suhailahmedaamro786/dinesmooth-vibes",
-    image: "/image.png",
-  },
+
   {
     title: "NPSD School ERP",
     description: "Multi-portal school management platform for student, teacher and admin workflows, including admissions, attendance, results, digital ID cards and role-based access.",
     tech: ["Next.js", "TypeScript", "Supabase", "PostgreSQL", "QR"],
     category: "School ERP / SaaS",
     liveUrl: "https://student-portal-chi-navy.vercel.app/",
-    githubUrl: "https://github.com/suhailahmedaamro786/Student-Portal-",
     image: "/NPSD School ERP.svg",
     portalLinks: [
       { label: "Student Portal", url: "https://student-portal-chi-navy.vercel.app/" },
@@ -84,7 +81,6 @@ const projects = [
     tech: ["Next.js", "TypeScript", "Documentation", "Vercel"],
     category: "AI / Documentation",
     liveUrl: "https://book-skp-claude.vercel.app/",
-    githubUrl: "https://github.com/SuhailAhmedAamro/BOOK-SKP-Claude-",
     image: "/NEXT.JS/physical AI & Humanoid Robotics.png",
   },
   {
@@ -93,7 +89,6 @@ const projects = [
     tech: ["Next.js", "TypeScript", "Sanity CMS", "Tailwind CSS"],
     category: "E-Commerce",
     liveUrl: "https://final-hackthoon-2-ska-git-main-suhailahmedaamros-projects.vercel.app/",
-    githubUrl: "https://github.com/SuhailAhmedAamro/E-Comm",
     image: "/NEXT.JS/E-Commerce website.png",
   },
   {
@@ -164,7 +159,6 @@ export default function Projects() {
                 <div className="mb-5 flex flex-wrap gap-2">{project.tech.map((tech) => <span key={tech} className="rounded-full bg-gray-100 px-2.5 py-1 text-xs dark:bg-gray-700">{tech}</span>)}</div>
                 <div className="flex flex-wrap gap-3">
                   <a href={project.liveUrl} target="_blank" rel="noopener noreferrer" className="btn-primary inline-flex items-center gap-2 text-sm"><ExternalLink size={16} /> Live Demo</a>
-                  {project.githubUrl && <a href={project.githubUrl} target="_blank" rel="noopener noreferrer" className="btn-secondary inline-flex items-center gap-2 text-sm"><Github size={16} /> Source Code</a>}
                   {project.portalLinks?.map((portal) => <a key={portal.label} href={portal.url} target="_blank" rel="noopener noreferrer" className="rounded-full border border-primary-200 px-3 py-1.5 text-xs text-primary-700 transition-colors hover:bg-primary-50 dark:border-primary-800 dark:text-primary-300 dark:hover:bg-gray-700">{portal.label} ↗</a>)}
                 </div>
               </div>
