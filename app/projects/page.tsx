@@ -19,7 +19,7 @@ const projects = [
     tech: ["Next.js", "React", "TypeScript", "Vercel"],
     category: "Education Platform",
     liveUrl: "https://education-hub-dusky.vercel.app/",
-    image: null,
+    image: "/image.png",
   },
   {
     title: "D-Pizza — Online Restaurant Website",
