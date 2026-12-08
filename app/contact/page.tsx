@@ -1,8 +1,8 @@
 import { Mail, Phone, MapPin, Briefcase, Clock, ExternalLink } from "lucide-react";
 
 const contactOptions = [
-  { title: "Email", detail: "suhailahmedamro786@gmail.com", href: "mailto:suhailahmedamro786@gmail.com", icon: Mail },
-  { title: "Phone / WhatsApp", detail: "+92 309 3305243", href: "https://wa.me/923093305243", icon: Phone },
+  { title: "Email", detail: "suhailahmedaamro786@gmail.com", href: "mailto:suhailahmedaamro786@gmail.com", icon: Mail },
+  { title: "Phone / WhatsApp", detail: "+92 315 3558383", href: "https://wa.me/923153558383", icon: Phone },
 ];
 
 export default function Contact() {
@@ -34,7 +34,7 @@ export default function Contact() {
             <h2 className="mb-4 text-3xl font-bold">What can I build for you?</h2>
             <p className="mb-6 leading-7 text-blue-100">Business websites, e-commerce stores, dashboards, school management systems, custom web applications and AI-powered workflows.</p>
             <div className="mb-7 flex items-center gap-3 text-sm text-blue-100"><Clock size={18} /> Share your idea and project requirements directly.</div>
-            <a href="https://wa.me/923093305243?text=Hi%20Suhail%2C%20I%20want%20to%20discuss%20a%20project." target="_blank" rel="noopener noreferrer" className="inline-flex w-fit items-center gap-2 rounded-lg bg-white px-6 py-3 font-semibold text-primary-700 transition-colors hover:bg-blue-50">Message on WhatsApp <ExternalLink size={17} /></a>
+            <a href="https://wa.me/923153558383?text=Hi%20Suhail%2C%20I%20want%20to%20discuss%20a%20project." target="_blank" rel="noopener noreferrer" className="inline-flex w-fit items-center gap-2 rounded-lg bg-white px-6 py-3 font-semibold text-primary-700 transition-colors hover:bg-blue-50">Message on WhatsApp <ExternalLink size={17} /></a>
           </div>
         </div>
       </section>
