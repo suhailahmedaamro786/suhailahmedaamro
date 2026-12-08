@@ -30,6 +30,15 @@ const projects = [
     image: "/dccid.png",
   },
   {
+    title: "SK Perfumes — Luxury Fragrances E-Commerce",
+    description: "A luxury fragrance storefront with product catalogues, product details, persistent cart and wishlist, and WhatsApp checkout for customers in Pakistan.",
+    tech: ["React 19", "TypeScript", "Tailwind CSS", "Vite", "WhatsApp"],
+    category: "E-Commerce / Retail",
+    liveUrl: "https://perfume-two-sigma.vercel.app/",
+    githubUrl: "https://github.com/suhailahmedaamro786/Perfume-",
+    image: "/sk-perfumes.jpg",
+  },
+  {
     title: "D-Pizza — Online Restaurant Website",
     description: "Restaurant website showcasing menu categories and helping customers place orders through WhatsApp, without forcing customers to create accounts.",
     tech: ["Next.js", "React", "Sanity CMS", "WhatsApp"],
