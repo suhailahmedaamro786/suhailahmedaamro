@@ -65,7 +65,7 @@ export default function Footer() {
               </li>
               <li className="flex items-start gap-2 text-gray-600 dark:text-gray-400">
                 <MapPin size={20} className="mt-1 flex-shrink-0" />
-                <span>Maliah Chowk near Bhatti colony Dadu</span>
+                <span>Dadu, Sindh, Pakistan</span>
               </li>
             </ul>
           </div>

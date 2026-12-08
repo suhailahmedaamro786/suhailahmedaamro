@@ -7,7 +7,7 @@ export const metadata: Metadata = {
   description: "Explore completed web apps, AI projects, school systems, e-commerce websites and Python applications built by Suhail Ahmed.",
   openGraph: {
     title: "Projects | Suhail Ahmed",
-    description: "Completed software projects with live demos, technology details and source-code links.",
+    description: "Selected software projects with live demos and technology details.",
     type: "website",
   },
 };

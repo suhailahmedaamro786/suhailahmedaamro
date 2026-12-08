@@ -116,7 +116,7 @@ export default function About() {
                   <MapPin className="text-primary-600 dark:text-primary-400 group-hover:rotate-12 transition-transform duration-300" size={20} />
                   <div>
                     <p className="text-sm text-gray-500 dark:text-gray-400">Location</p>
-                    <p className="font-medium">Maliah Chowk near Bhatti colony Dadu</p>
+                    <p className="font-medium">Dadu, Sindh, Pakistan</p>
                   </div>
                 </div>
               </div>
