@@ -1,249 +1,195 @@
 "use client";
 
-import { GraduationCap, Award, Languages, MapPin, Phone, Mail } from "lucide-react";
+import {
+  Award,
+  BadgeCheck,
+  BookOpen,
+  BrainCircuit,
+  Cloud,
+  Code2,
+  GraduationCap,
+  Languages,
+  MapPin,
+  Sparkles,
+} from "lucide-react";
 
-const education = [
+const qualifications = [
   {
-    degree: "Governor Initiative for AI, Web 3.0 & Metaverse",
-    year: "2024 - Ongoing",
-    institution: "Governor House",
-    grade: "In Progress",
+    title: "Diploma in Information Technology (DIT)",
+    provider: "Sindh Board of Technical Education (SBTE), Karachi",
+    institute: "Classic Institute of Science & Technology, Dadu",
+    detail: "1-year diploma · A Grade stated in supplied record · Issued Apr 27, 2021",
+    icon: GraduationCap,
   },
   {
-    degree: "Diploma in Information Technology",
-    year: "2022",
-    institution: "Shaheed Mohtarma Benazir Bhutto University",
-    grade: "A Grade",
-  },
-  {
-    degree: "Bachelor of Arts",
-    year: "2023",
-    institution: "Ustad Bukhari Degree College",
-    grade: "Second Division",
-  },
-  {
-    degree: "Intermediate (Pre-Engineering)",
-    year: "2019",
-    institution: "Ustad Bukhari Degree College",
-    grade: "C Grade",
-  },
-  {
-    degree: "Matriculation",
-    year: "2017",
-    institution: "Government Talib-ul-Mola High School",
-    grade: "B Grade",
-  },
-  {
-    degree: "Office Automation Course",
-    year: "2021",
-    institution: "Benazir Youth Program",
-    grade: "Merit",
+    title: "CIT / Office Automation",
+    provider: "BBSHRRDB, Government of Sindh",
+    institute: "Classic Institute of Science & Technology, Dadu",
+    detail: "4-month training · Mar–Jun 2021 · Certificate issued Oct 5, 2021",
+    icon: BookOpen,
   },
 ];
 
-const achievements = [
+const certificates = [
   {
-    title: "IBA Test Performance",
-    description: "Scored 45 Points in IBA 5 BPS to 15 BPS Test",
-    icon: "🏆",
+    group: "DigiSkills Training Program · DSTP 3.0",
+    subtitle: "Government-supported online skills training",
+    items: [
+      { title: "Full Stack Development with MERN", batch: "Batch 04 · Aug–Oct 2026", issued: "Nov 18, 2026", id: "DNPD8RPMK", icon: Code2 },
+      { title: "Cloud Computing", batch: "Batch 04 · Aug–Oct 2026", issued: "Nov 18, 2026", id: "SGX5N7HMK", icon: Cloud },
+      { title: "Data Analytics and Business Intelligence", batch: "Batch 03 · Apr–Jul 2026", issued: "Jul 20, 2026", id: "TE72XMMMK", icon: BrainCircuit },
+      { title: "Artificial Intelligence Using Python", batch: "Batch 03 · Apr–Jul 2026", issued: "Jul 20, 2026", id: "SUAJTZXMK", icon: BrainCircuit },
+    ],
   },
   {
-    title: "IT Diploma Excellence",
-    description: "Completed 1-Year IT Diploma with Distinction (A Grade)",
-    icon: "🎓",
+    group: "National AI Training Initiative · ACT AI",
+    subtitle: "AIOU Islamabad · HEC · NAVTTC · Prime Minister’s Youth Programme",
+    items: [
+      { title: "Awareness, Competency & Tools Training for Artificial Intelligence", batch: "Cycle 1 · Jun 8–Jul 29, 2026", issued: "Jul 29, 2026", id: "ACTAI-C1-2026-00058-L7LT", icon: BrainCircuit },
+    ],
   },
   {
-    title: "Project Portfolio",
-    description: "Created multiple Next.js & React projects deployed on Vercel",
-    icon: "💻",
+    group: "Pak Angels Silicon Valley · USA",
+    subtitle: "Generative & Agentic AI Training · Cohort 11",
+    items: [
+      { title: "Generative and Agentic AI Application Developer", batch: "Aug–Oct 2026 · Skilled Performer", issued: "Oct 17, 2026", id: "PAGAI-SP-0148", icon: Sparkles },
+    ],
   },
   {
-    title: "Python Development",
-    description: "Developed Python + Streamlit applications",
-    icon: "🐍",
+    group: "Udemy",
+    subtitle: "Online professional courses",
+    items: [
+      { title: "Python Certification – The Next Level Python", batch: "Instructor: Ganesh Kadam · 3 hours", issued: "Aug 4, 2026", id: "UC-58716177-98e4-4106-abad-928fc751dcf9", icon: Code2 },
+      { title: "Flutter REST API BootCamp: Build 3 Real World Apps", batch: "Instructor: Vapa Academy · 6.5 hours", issued: "Aug 4, 2026", id: "UC-969a3e75-6849-4119-8bbf-90c742167543", icon: Code2 },
+      { title: "Python for Machine Learning: The Complete Beginner’s Course", batch: "Instructors: Meta Brains, Skool of AI · 2.5 hours", issued: "Aug 4, 2026", id: "UC-5ba81b97-d326-499b-b9a0-1674ad2e70e4", icon: BrainCircuit },
+    ],
   },
   {
-    title: "Office Automation",
-    description: "Certified in Office Automation with Merit",
-    icon: "📊",
+    group: "AI Institute",
+    subtitle: "Online foundational training",
+    items: [
+      { title: "Artificial Intelligence Basic Course", batch: "8-week online course", issued: "Jun 17, 2026", id: "CERT A170626064", icon: BrainCircuit },
+    ],
   },
 ];
 
 const languages = [
-  { name: "English", level: "Fluent" },
+  { name: "English", level: "Beginner" },
   { name: "Urdu", level: "Fluent" },
   { name: "Sindhi", level: "Fluent" },
 ];
 
 export default function About() {
   return (
-    <div className="min-h-screen">
-      {/* Profile Section */}
-      <section className="section-padding bg-gradient-to-br from-primary-50 to-blue-50 dark:from-gray-900 dark:to-gray-800">
-        <div className="container-custom">
-          <div className="max-w-4xl mx-auto">
-            <h1 className="text-4xl sm:text-5xl font-bold mb-6 text-center">
-              About <span className="gradient-text">Me</span>
-            </h1>
-            <div className="bg-white dark:bg-gray-800 rounded-2xl p-8 shadow-lg hover:shadow-2xl hover:scale-105 transition-all duration-500" style={{ animation: "fadeInUp 0.8s ease-out" }}>
-              <div className="mb-8">
-                <h2 className="text-2xl font-bold mb-4 text-transparent bg-clip-text bg-gradient-to-r from-primary-600 to-blue-500">Profile Statement</h2>
-                <p className="text-lg text-gray-700 dark:text-gray-300 leading-relaxed">
-                  Recent IT graduate proficient in front-end development (React.js, Next.js, TypeScript)
-                  and Python programming. Skilled in MS Office Suite and office automation with strong
-                  problem-solving abilities. Seeking opportunities to apply technical and administrative
-                  skills in a dynamic environment.
-                </p>
-              </div>
-
-              {/* Contact Details */}
-              <div className="grid md:grid-cols-2 gap-4 pt-6 border-t border-gray-200 dark:border-gray-700">
-                <div className="flex items-center gap-3 group hover:translate-x-2 transition-transform duration-300">
-                  <Phone className="text-primary-600 dark:text-primary-400 group-hover:rotate-12 transition-transform duration-300" size={20} />
-                  <div>
-                    <p className="text-sm text-gray-500 dark:text-gray-400">Phone</p>
-                    <p className="font-medium">+92 309 3305243</p>
-                  </div>
-                </div>
-                <div className="flex items-center gap-3 group hover:translate-x-2 transition-transform duration-300">
-                  <Mail className="text-primary-600 dark:text-primary-400 group-hover:rotate-12 transition-transform duration-300" size={20} />
-                  <div>
-                    <p className="text-sm text-gray-500 dark:text-gray-400">Email</p>
-                    <p className="font-medium break-all">suhailahmedamro786@gmail.com</p>
-                  </div>
-                </div>
-                <div className="flex items-center gap-3 md:col-span-2 group hover:translate-x-2 transition-transform duration-300">
-                  <MapPin className="text-primary-600 dark:text-primary-400 group-hover:rotate-12 transition-transform duration-300" size={20} />
-                  <div>
-                    <p className="text-sm text-gray-500 dark:text-gray-400">Location</p>
-                    <p className="font-medium">Dadu, Sindh, Pakistan</p>
-                  </div>
-                </div>
-              </div>
-            </div>
+    <main className="min-h-screen overflow-hidden bg-[#070b14] text-slate-100">
+      <section className="relative border-b border-white/10 px-5 pb-16 pt-20 sm:px-8 sm:pb-24 sm:pt-28">
+        <div className="pointer-events-none absolute inset-0 about-grid opacity-50" />
+        <div className="pointer-events-none absolute -right-32 top-0 h-96 w-96 rounded-full bg-cyan-500/10 blur-3xl about-float" />
+        <div className="relative mx-auto max-w-6xl">
+          <p className="about-reveal mb-4 inline-flex items-center gap-2 rounded-full border border-cyan-400/25 bg-cyan-400/10 px-4 py-2 text-xs font-semibold uppercase tracking-[.2em] text-cyan-300">
+            <Sparkles size={14} /> About the developer
+          </p>
+          <h1 className="about-reveal about-delay-1 max-w-4xl text-4xl font-bold leading-tight tracking-tight sm:text-6xl">
+            Building useful digital products with{" "}
+            <span className="bg-gradient-to-r from-cyan-300 to-blue-400 bg-clip-text text-transparent">code and AI.</span>
+          </h1>
+          <p className="about-reveal about-delay-2 mt-7 max-w-3xl text-base leading-8 text-slate-300 sm:text-lg">
+            I’m a full-stack developer and AI-focused builder from Dadu, Sindh, Pakistan, and the founder of SK DEV TEAM. I enjoy turning practical problems into websites, applications, dashboards, and AI-powered solutions.
+          </p>
+          <div className="about-reveal about-delay-3 mt-8 flex flex-wrap gap-3">
+            {["Full-Stack Development", "Artificial Intelligence", "Cloud & Data"].map((tag) => (
+              <span key={tag} className="rounded-full border border-white/10 bg-white/[.04] px-4 py-2 text-sm text-slate-300">{tag}</span>
+            ))}
+          </div>
+          <div className="mt-10 flex items-center gap-2 text-sm text-slate-400">
+            <MapPin size={16} className="text-cyan-300" /> Dadu, Sindh, Pakistan
           </div>
         </div>
       </section>
 
-      {/* Education Section */}
-      <section className="section-padding">
-        <div className="container-custom">
-          <div className="max-w-4xl mx-auto">
-            <div className="flex items-center gap-3 mb-8">
-              <GraduationCap className="text-primary-600 dark:text-primary-400" size={32} />
-              <h2 className="text-3xl font-bold">Education</h2>
-            </div>
-            <div className="space-y-6">
-              {education.map((edu, index) => (
-                <div
-                  key={index}
-                  className="bg-white dark:bg-gray-800 rounded-lg p-6 border-2 border-gray-200 dark:border-gray-700 hover:shadow-2xl hover:-translate-y-2 hover:border-primary-400 transition-all duration-300"
-                  style={{ animation: `fadeInLeft 0.6s ease-out ${index * 0.1}s both` }}
-                >
-                  <div className="flex flex-col sm:flex-row sm:justify-between sm:items-start gap-2 mb-2">
-                    <h3 className="text-xl font-semibold text-primary-600 dark:text-primary-400">
-                      {edu.degree}
-                    </h3>
-                    <span className="text-sm font-medium text-gray-600 dark:text-gray-400 bg-gray-100 dark:bg-gray-700 px-3 py-1 rounded-full w-fit">
-                      {edu.year}
-                    </span>
+      <section className="px-5 py-16 sm:px-8 sm:py-20">
+        <div className="mx-auto grid max-w-6xl gap-8 lg:grid-cols-[.8fr_1.2fr]">
+          <div>
+            <p className="text-sm font-semibold uppercase tracking-[.2em] text-cyan-300">Learning journey</p>
+            <h2 className="mt-3 text-3xl font-bold sm:text-4xl">Education & qualifications</h2>
+            <p className="mt-4 leading-7 text-slate-400">A foundation in information technology and office automation, complemented by ongoing learning in software development and AI.</p>
+          </div>
+          <div className="space-y-4">
+            {qualifications.map((item, index) => {
+              const Icon = item.icon;
+              return (
+                <article key={item.title} className="about-card group rounded-2xl border border-white/10 bg-white/[.035] p-6 transition duration-300 hover:-translate-y-1 hover:border-cyan-300/40 hover:bg-white/[.06]" style={{ animationDelay: `${index * 120}ms` }}>
+                  <div className="flex gap-4">
+                    <div className="rounded-xl border border-cyan-300/20 bg-cyan-300/10 p-3 text-cyan-300"><Icon size={22} /></div>
+                    <div>
+                      <h3 className="text-lg font-semibold text-white">{item.title}</h3>
+                      <p className="mt-1 text-sm text-cyan-200">{item.provider}</p>
+                      <p className="mt-1 text-sm text-slate-400">{item.institute}</p>
+                      <p className="mt-3 text-xs leading-6 text-slate-500">{item.detail}</p>
+                    </div>
                   </div>
-                  <p className="text-gray-700 dark:text-gray-300 mb-1">{edu.institution}</p>
-                  <p className="text-sm text-gray-600 dark:text-gray-400">
-                    Grade: <span className="font-semibold">{edu.grade}</span>
-                  </p>
-                </div>
-              ))}
-            </div>
+                </article>
+              );
+            })}
           </div>
         </div>
       </section>
 
-      {/* Achievements Section */}
-      <section className="section-padding bg-gray-50 dark:bg-gray-800/50">
-        <div className="container-custom">
-          <div className="max-w-4xl mx-auto">
-            <div className="flex items-center gap-3 mb-8">
-              <Award className="text-primary-600 dark:text-primary-400" size={32} />
-              <h2 className="text-3xl font-bold">Achievements</h2>
+      <section className="border-y border-white/10 bg-[#0b1220] px-5 py-16 sm:px-8 sm:py-20">
+        <div className="mx-auto max-w-6xl">
+          <div className="mb-10 flex flex-col justify-between gap-4 sm:flex-row sm:items-end">
+            <div>
+              <p className="text-sm font-semibold uppercase tracking-[.2em] text-cyan-300">Verified learning record</p>
+              <h2 className="mt-3 text-3xl font-bold sm:text-4xl">Certifications & training</h2>
             </div>
-            <div className="grid md:grid-cols-2 gap-6">
-              {achievements.map((achievement, index) => (
-                <div
-                  key={index}
-                  className="bg-white dark:bg-gray-800 rounded-lg p-6 border-2 border-gray-200 dark:border-gray-700 hover:shadow-2xl hover:-translate-y-2 hover:border-primary-400 transition-all duration-300 group"
-                  style={{ animation: `fadeInUp 0.6s ease-out ${index * 0.1}s both` }}
-                >
-                  <div className="text-4xl mb-3 transform group-hover:scale-125 group-hover:rotate-12 transition-transform duration-300">{achievement.icon}</div>
-                  <h3 className="text-lg font-semibold mb-2">{achievement.title}</h3>
-                  <p className="text-gray-600 dark:text-gray-400">{achievement.description}</p>
-                </div>
-              ))}
-            </div>
+            <p className="max-w-xl text-sm leading-6 text-slate-400">Courses and programs completed across software development, cloud computing, data analytics, and artificial intelligence.</p>
           </div>
+          <div className="grid gap-6 md:grid-cols-2">
+            {certificates.map((group, groupIndex) => (
+              <section key={group.group} className="about-card rounded-2xl border border-white/10 bg-white/[.035] p-6 transition duration-300 hover:border-cyan-300/30" style={{ animationDelay: `${groupIndex * 100}ms` }}>
+                <div className="mb-5 border-b border-white/10 pb-4">
+                  <div className="flex items-center gap-2 text-cyan-300"><BadgeCheck size={18} /><span className="text-xs font-semibold uppercase tracking-wider">Training provider</span></div>
+                  <h3 className="mt-2 text-xl font-bold text-white">{group.group}</h3>
+                  <p className="mt-1 text-xs leading-5 text-slate-500">{group.subtitle}</p>
+                </div>
+                <div className="space-y-5">
+                  {group.items.map((item) => {
+                    const Icon = item.icon;
+                    return (
+                      <article key={item.id} className="flex gap-3">
+                        <div className="mt-1 text-cyan-300"><Icon size={18} /></div>
+                        <div className="min-w-0">
+                          <h4 className="font-semibold leading-6 text-slate-100">{item.title}</h4>
+                          <p className="mt-1 text-xs leading-5 text-slate-400">{item.batch}</p>
+                          <p className="mt-1 text-xs text-slate-500">Issued: {item.issued}</p>
+                          <p className="mt-1 break-all font-mono text-[10px] text-slate-600">Certificate ID: {item.id}</p>
+                        </div>
+                      </article>
+                    );
+                  })}
+                </div>
+              </section>
+            ))}
+          </div>
+          <p className="mt-6 text-xs leading-6 text-slate-500">Certificate details are displayed as supplied. DigiSkills verification is available at <a className="text-cyan-300 underline decoration-cyan-300/40 underline-offset-4 hover:text-cyan-200" href="https://digiskills.pk/verify" target="_blank" rel="noreferrer">digiskills.pk/verify</a>. Other verification links were not included in the supplied details.</p>
         </div>
       </section>
 
-      {/* Languages Section */}
-      <section className="section-padding">
-        <div className="container-custom">
-          <div className="max-w-4xl mx-auto">
-            <div className="flex items-center gap-3 mb-8">
-              <Languages className="text-primary-600 dark:text-primary-400" size={32} />
-              <h2 className="text-3xl font-bold">Languages</h2>
+      <section className="px-5 py-16 sm:px-8 sm:py-20">
+        <div className="mx-auto grid max-w-6xl gap-10 md:grid-cols-2">
+          <div>
+            <div className="flex items-center gap-3"><Languages className="text-cyan-300" size={24} /><h2 className="text-2xl font-bold">Languages</h2></div>
+            <div className="mt-6 grid grid-cols-3 gap-3">
+              {languages.map((language) => <div key={language.name} className="rounded-xl border border-white/10 bg-white/[.035] p-4 text-center"><p className="font-semibold">{language.name}</p><p className="mt-1 text-xs text-slate-400">{language.level}</p></div>)}
             </div>
-            <div className="grid grid-cols-1 sm:grid-cols-3 gap-6">
-              {languages.map((language, index) => (
-                <div
-                  key={index}
-                  className="bg-gradient-to-br from-primary-50 to-blue-50 dark:from-gray-800 dark:to-gray-700 rounded-lg p-6 text-center border-2 border-gray-200 dark:border-gray-700 hover:shadow-2xl hover:-translate-y-3 hover:scale-105 hover:border-primary-400 transition-all duration-300"
-                  style={{ animation: `fadeInRight 0.6s ease-out ${index * 0.2}s both` }}
-                >
-                  <h3 className="text-xl font-semibold mb-2">{language.name}</h3>
-                  <p className="text-primary-600 dark:text-primary-400 font-medium">
-                    {language.level}
-                  </p>
-                </div>
-              ))}
-            </div>
+          </div>
+          <div className="rounded-2xl border border-cyan-300/20 bg-gradient-to-br from-cyan-400/10 to-blue-500/5 p-7">
+            <p className="text-sm font-semibold uppercase tracking-[.2em] text-cyan-300">What I’m working toward</p>
+            <h2 className="mt-3 text-2xl font-bold">Learning by building.</h2>
+            <p className="mt-3 text-sm leading-7 text-slate-300">My focus is to keep strengthening my engineering fundamentals, build reliable products, and use AI thoughtfully to solve real business and community problems.</p>
           </div>
         </div>
       </section>
-
-      <style jsx>{`
-        @keyframes fadeInUp {
-          from {
-            opacity: 0;
-            transform: translateY(40px);
-          }
-          to {
-            opacity: 1;
-            transform: translateY(0);
-          }
-        }
-
-        @keyframes fadeInLeft {
-          from {
-            opacity: 0;
-            transform: translateX(-40px);
-          }
-          to {
-            opacity: 1;
-            transform: translateX(0);
-          }
-        }
-
-        @keyframes fadeInRight {
-          from {
-            opacity: 0;
-            transform: translateX(40px);
-          }
-          to {
-            opacity: 1;
-            transform: translateX(0);
-          }
-        }
-      `}</style>
-    </div>
+    </main>
   );
 }
