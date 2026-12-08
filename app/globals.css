@@ -98,3 +98,27 @@ body {
   .home-reveal, .home-float, .home-float-delayed { animation: none !important; opacity: 1 !important; transform: none !important; }
   html { scroll-behavior: auto; }
 }
+
+
+/* Shared motion and small-screen safeguards */
+@keyframes fadeInUp {
+  from { opacity: 0; transform: translate3d(0, 20px, 0); }
+  to { opacity: 1; transform: translate3d(0, 0, 0); }
+}
+.page-enter { animation: fadeInUp .65s cubic-bezier(.2,.7,.2,1) both; }
+a, button { -webkit-tap-highlight-color: transparent; }
+img, video, iframe { max-width: 100%; }
+:focus-visible { outline: 2px solid #22d3ee; outline-offset: 3px; }
+@media (max-width: 640px) {
+  .section-padding { @apply px-4 py-14; }
+  .container-custom { width: 100%; }
+  h1 { overflow-wrap: anywhere; }
+}
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    scroll-behavior: auto !important;
+    animation-duration: .01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: .01ms !important;
+  }
+}
