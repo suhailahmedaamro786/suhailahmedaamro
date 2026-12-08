@@ -30,6 +30,15 @@ const projects = [
     image: "/dccid.png",
   },
   {
+    title: "Aspire Health International — Nursing Education & Licensure",
+    description: "An international nursing education and admissions platform for Gulf nursing and NCLEX-RN preparation, with online applications, application tracking, administrative governance and an AI voice guide.",
+    tech: ["Next.js", "TypeScript", "Tailwind CSS", "Supabase", "PostgreSQL", "AI Voice Assistant"],
+    category: "Healthcare / Education Platform",
+    liveUrl: "https://aspire-health-international.vercel.app/",
+    githubUrl: "https://github.com/suhailahmedaamro786/Aspire-Health-International-",
+    image: "/aspire-health-ai-guide.jpeg",
+  },
+  {
     title: "SK Perfumes — Luxury Fragrances E-Commerce",
     description: "A luxury fragrance storefront with product catalogues, product details, persistent cart and wishlist, and WhatsApp checkout for customers in Pakistan.",
     tech: ["React 19", "TypeScript", "Tailwind CSS", "Vite", "WhatsApp"],
