@@ -52,9 +52,9 @@ const projects = [
     description: "Restaurant website showcasing menu categories and helping customers place orders through WhatsApp, without forcing customers to create accounts.",
     tech: ["Next.js", "React", "Sanity CMS", "WhatsApp"],
     category: "Restaurant / E-Commerce",
-    liveUrl: "https://d-pizza.vercel.app/",
+    liveUrl: "https://www.d-pizza.shop/",
     githubUrl: "https://github.com/suhailahmedaamro786/dinesmooth-vibes",
-    image: "/d-pizza-hero.jpg",
+    image: "/image.png",
   },
   {
     title: "NPSD School ERP",
