@@ -18,8 +18,7 @@ Portfolio website for showcasing completed web applications, AI projects, educat
 | --- | --- | --- |
 | Education Hub | Learning resources, articles and job/internship opportunities | https://education-hub-dusky.vercel.app/ |
 | D-Pizza | Restaurant menu website with WhatsApp ordering | https://d-pizza.vercel.app/ |
-| AI StudyMate | AI-assisted study application | https://ai-studymate-dkel.vercel.app/ |
-| Personal AI Assistant | Personal assistant web application | https://personal-ai-assistance-pearl.vercel.app/ |
+| Dadu Chamber of Commerce & Industry (DCCID) | Digital chamber and local business platform | https://dccid.vercel.app/ |
 | NPSD School ERP | Student, teacher and admin portals for school workflows | https://student-portal-chi-navy.vercel.app/ |
 | University AI Assistant | Conversational university information assistant | https://aamro-university-agent.vercel.app/ |
 | Physical AI & Humanoid Robotics Platform | Technical learning and documentation platform | https://book-skp-claude.vercel.app/ |
