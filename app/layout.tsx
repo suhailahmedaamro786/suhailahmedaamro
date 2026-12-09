@@ -8,22 +8,62 @@ import WhatsAppFloat from "@/components/WhatsAppFloat";
 
 const inter = Inter({ subsets: ["latin"] });
 
+const siteUrl = "https://suhailahmedaamro.vercel.app";
+
 export const metadata: Metadata = {
-  metadataBase: new URL("https://suhailahmedaamro.vercel.app"),
-  title: { default: "Suhail Ahmed | AI & Web Developer", template: "%s | Suhail Ahmed" },
-  description: "Suhail Ahmed's portfolio featuring AI applications, Next.js web development, Python projects, dashboards and automation work.",
-  keywords: ["Suhail Ahmed", "AI Developer", "Web Developer", "Next.js", "TypeScript", "Python", "Portfolio"],
-  authors: [{ name: "Suhail Ahmed" }],
-  creator: "Suhail Ahmed",
-  openGraph: {
-    title: "Suhail Ahmed | AI & Web Developer",
-    description: "Explore AI applications, web projects, Python tools and software work by Suhail Ahmed.",
-    type: "website",
-    url: "https://suhailahmedaamro.vercel.app",
-    siteName: "Suhail Ahmed Portfolio",
+  metadataBase: new URL(siteUrl),
+  title: {
+    default: "Suhail Ahmed Aamro | Full-Stack Developer & AI Engineer",
+    template: "%s | Suhail Ahmed Aamro",
   },
-  twitter: { card: "summary_large_image", title: "Suhail Ahmed | AI & Web Developer", description: "AI, web development, Python and software projects by Suhail Ahmed." },
-  robots: { index: true, follow: true },
+  description:
+    "Official portfolio of Suhail Ahmed Aamro, Founder of SK DEV TEAM in Dadu, Sindh, Pakistan. Explore web development, AI projects, Python applications and software solutions.",
+  applicationName: "Suhail Ahmed Aamro Portfolio",
+  keywords: [
+    "Suhail Ahmed Aamro",
+    "SK DEV TEAM",
+    "Full-Stack Developer",
+    "AI Engineer",
+    "Web Developer Pakistan",
+    "Next.js Developer",
+    "React Developer",
+    "TypeScript",
+    "Python",
+    "Dadu Sindh",
+    "Software Projects",
+  ],
+  authors: [{ name: "Suhail Ahmed Aamro" }],
+  creator: "Suhail Ahmed Aamro",
+  publisher: "Suhail Ahmed Aamro",
+  alternates: {
+    canonical: "/",
+  },
+  openGraph: {
+    title: "Suhail Ahmed Aamro | Full-Stack Developer & AI Engineer",
+    description:
+      "Explore web applications, AI projects, Python tools and software work by Suhail Ahmed Aamro, Founder of SK DEV TEAM.",
+    type: "website",
+    url: siteUrl,
+    siteName: "Suhail Ahmed Aamro Portfolio",
+    locale: "en_PK",
+  },
+  twitter: {
+    card: "summary",
+    title: "Suhail Ahmed Aamro | Developer & AI Engineer",
+    description:
+      "Web development, AI projects, Python applications and software solutions by Suhail Ahmed Aamro.",
+  },
+  robots: {
+    index: true,
+    follow: true,
+    googleBot: {
+      index: true,
+      follow: true,
+      "max-image-preview": "large",
+      "max-snippet": -1,
+      "max-video-preview": -1,
+    },
+  },
 };
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
