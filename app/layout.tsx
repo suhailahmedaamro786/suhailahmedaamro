@@ -12,6 +12,7 @@ const siteUrl = "https://suhailahmedaamro.vercel.app";
 
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
+  icons: { icon: [{ url: "/icon.svg", type: "image/svg+xml" }], shortcut: ["/icon.svg"], apple: ["/icon.svg"] },
   title: {
     default: "Suhail Ahmed Aamro | Full-Stack Developer & AI Engineer",
     template: "%s | Suhail Ahmed Aamro",
@@ -43,12 +44,14 @@ export const metadata: Metadata = {
     description:
       "Explore web applications, AI projects, Python tools and software work by Suhail Ahmed Aamro, Founder of SK DEV TEAM.",
     type: "website",
+    images: [{ url: "/sa-logo.svg", width: 128, height: 128, alt: "SA — Suhail Ahmed Aamro" }],
     url: siteUrl,
     siteName: "Suhail Ahmed Aamro Portfolio",
     locale: "en_PK",
   },
   twitter: {
     card: "summary",
+    images: ["/sa-logo.svg"],
     title: "Suhail Ahmed Aamro | Developer & AI Engineer",
     description:
       "Web development, AI projects, Python applications and software solutions by Suhail Ahmed Aamro.",
