@@ -13,7 +13,7 @@ import {
 } from "lucide-react";
 
 export const metadata: Metadata = {
-  title: "About | Suhail Ahmed Aamro",
+  title: "About",
   description: "Learn about Suhail Ahmed Aamro, Founder of SK DEV TEAM, his education, professional training and journey in software development and AI.",
   alternates: { canonical: "/about" },
   openGraph: { title: "About Suhail Ahmed Aamro", description: "Education, training and development journey of Suhail Ahmed Aamro.", url: "/about", type: "profile" },
