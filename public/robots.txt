@@ -1,4 +1,0 @@
-User-agent: *
-Allow: /
-
-Sitemap: https://suhailahmedaamro.vercel.app/sitemap.xml
