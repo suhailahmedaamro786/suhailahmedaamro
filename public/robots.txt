@@ -1,5 +1,4 @@
-# https://www.robotstxt.org/robotstxt.html
 User-agent: *
 Allow: /
 
-Sitemap: https://suhailahmedaamro786.github.io/suhailahmedaamro/sitemap.xml
+Sitemap: https://suhailahmedaamro.vercel.app/sitemap.xml
