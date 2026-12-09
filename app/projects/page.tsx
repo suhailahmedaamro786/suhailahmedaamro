@@ -134,15 +134,34 @@ export default function Projects() {
           <p className="mb-3 text-sm font-semibold uppercase tracking-[0.2em] text-primary-600 dark:text-primary-400">Selected work</p>
           <h1 className="mb-6 text-4xl font-bold sm:text-5xl">My <span className="gradient-text">Projects</span></h1>
           <p className="mx-auto max-w-2xl text-lg text-gray-700 dark:text-gray-300">A curated showcase of completed and deployed web applications, AI tools, education platforms, management systems and Python projects. Open a live demo to explore each project.</p>
-          <div className="mt-8 flex flex-wrap justify-center gap-2">
-            {categories.map((category) => <span key={category} className="rounded-full border bg-white px-3 py-1.5 text-sm dark:border-gray-700 dark:bg-gray-800">{category}</span>)}
+          <div className="mt-8 grid grid-cols-1 gap-3 sm:grid-cols-3">
+            <div className="rounded-xl border border-white/70 bg-white/80 px-4 py-3 shadow-sm dark:border-gray-700 dark:bg-gray-800/80">
+              <p className="text-2xl font-bold text-primary-600 dark:text-primary-400">{projects.length}</p>
+              <p className="text-xs text-gray-600 dark:text-gray-400">Portfolio projects</p>
+            </div>
+            <div className="rounded-xl border border-white/70 bg-white/80 px-4 py-3 shadow-sm dark:border-gray-700 dark:bg-gray-800/80">
+              <p className="text-2xl font-bold text-primary-600 dark:text-primary-400">{categories.length - 1}</p>
+              <p className="text-xs text-gray-600 dark:text-gray-400">Project categories</p>
+            </div>
+            <div className="rounded-xl border border-white/70 bg-white/80 px-4 py-3 shadow-sm dark:border-gray-700 dark:bg-gray-800/80">
+              <p className="text-2xl font-bold text-primary-600 dark:text-primary-400">Live</p>
+              <p className="text-xs text-gray-600 dark:text-gray-400">Demo links available</p>
+            </div>
           </div>
         </div>
       </section>
       <section className="section-padding">
-        <div className="container-custom grid gap-8 md:grid-cols-2 lg:grid-cols-3">
+        <div className="container-custom">
+          <div className="mb-7 flex flex-wrap items-center justify-between gap-3">
+            <div>
+              <h2 className="text-2xl font-bold">Project Gallery</h2>
+              <p className="mt-1 text-sm text-gray-600 dark:text-gray-400">Browse the work by category and open the live demos.</p>
+            </div>
+            <span className="rounded-full border border-primary-200 px-3 py-1 text-sm font-medium text-primary-700 dark:border-primary-800 dark:text-primary-300">{projects.length} projects</span>
+          </div>
+          <div className="grid gap-8 md:grid-cols-2 lg:grid-cols-3">
           {projects.map((project, index) => (
-            <article key={project.title} className="group overflow-hidden rounded-2xl border bg-white shadow-sm transition-all duration-300 hover:-translate-y-1 hover:shadow-xl dark:border-gray-700 dark:bg-gray-800" style={{ animation: `fadeInUp .5s ease-out ${index * .04}s both` }}>
+            <article key={project.title} className="group flex h-full flex-col overflow-hidden rounded-2xl border bg-white shadow-sm transition-all duration-300 hover:-translate-y-1 hover:shadow-xl dark:border-gray-700 dark:bg-gray-800" style={{ animation: `fadeInUp .5s ease-out ${index * .04}s both` }}>
               {project.image ? (
                 <div className="relative h-52 w-full overflow-hidden bg-gray-100 dark:bg-gray-700">
                   <Image src={project.image} alt={`${project.title} project preview`} fill sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 33vw" className="object-cover transition-transform duration-500 group-hover:scale-105" />
@@ -152,18 +171,19 @@ export default function Projects() {
                   Real project screenshot coming soon
                 </div>
               )}
-              <div className="p-6">
+              <div className="flex flex-1 flex-col p-6">
                 <span className="text-xs font-semibold text-primary-600 dark:text-primary-400">{project.category}</span>
                 <h2 className="mb-3 mt-2 text-xl font-bold">{project.title}</h2>
                 <p className="mb-4 text-sm leading-6 text-gray-600 dark:text-gray-400">{project.description}</p>
                 <div className="mb-5 flex flex-wrap gap-2">{project.tech.map((tech) => <span key={tech} className="rounded-full bg-gray-100 px-2.5 py-1 text-xs dark:bg-gray-700">{tech}</span>)}</div>
-                <div className="flex flex-wrap gap-3">
+                <div className="mt-auto flex flex-wrap gap-3 pt-2">
                   <a href={project.liveUrl} target="_blank" rel="noopener noreferrer" className="btn-primary inline-flex items-center gap-2 text-sm"><ExternalLink size={16} /> Live Demo</a>
                   {project.portalLinks?.map((portal) => <a key={portal.label} href={portal.url} target="_blank" rel="noopener noreferrer" className="rounded-full border border-primary-200 px-3 py-1.5 text-xs text-primary-700 transition-colors hover:bg-primary-50 dark:border-primary-800 dark:text-primary-300 dark:hover:bg-gray-700">{portal.label} ↗</a>)}
                 </div>
               </div>
             </article>
           ))}
+          </div>
         </div>
       </section>
     </div>
