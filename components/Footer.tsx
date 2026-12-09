@@ -1,4 +1,5 @@
 import Link from "next/link";
+import Image from "next/image";
 import { Github, Linkedin, Mail, Phone, MapPin, MessageCircle, ArrowUpRight, FileText } from "lucide-react";
 
 const links = [
@@ -17,10 +18,14 @@ export default function Footer() {
       <div className="container-custom relative px-4 py-12 sm:px-6 sm:py-14 lg:px-8">
         <div className="grid gap-10 sm:grid-cols-2 lg:grid-cols-[1.3fr_.7fr_1fr]">
           <div className="max-w-sm">
-            <Link href="/" className="inline-flex text-2xl font-extrabold tracking-tight gradient-text">Suhail Ahmed Aamro</Link>
+            <Link href="/" aria-label="Suhail Ahmed Aamro — Home" className="group inline-flex items-center gap-3 rounded-xl focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-cyan-500">
+              <Image src="/sa-logo.svg" alt="SA monogram" width={48} height={48} className="h-12 w-12 rounded-xl shadow-lg shadow-cyan-500/10 transition duration-300 group-hover:scale-105 group-hover:rotate-3" />
+              <span className="text-lg font-extrabold tracking-tight text-slate-900 transition-colors group-hover:text-cyan-600 dark:text-white dark:group-hover:text-cyan-300">Suhail Ahmed <span className="gradient-text">Aamro</span></span>
+            </Link>
             <p className="mt-4 text-sm leading-7 text-slate-600 dark:text-slate-400">
-              AI and full-stack development portfolio — selected projects, technical skills and ways to connect.
+              Full-stack development and AI engineering portfolio. Building practical digital products as Founder of SK DEV TEAM.
             </p>
+            <p className="mt-3 text-xs font-semibold uppercase tracking-[.16em] text-cyan-700 dark:text-cyan-300">SK DEV TEAM · Dadu, Pakistan</p>
             <a href="/Suhail_Ahmed_Aamro_Resume_Updated.pdf" target="_blank" rel="noopener noreferrer" className="mt-5 inline-flex items-center gap-2 rounded-xl border border-cyan-500/30 px-4 py-2.5 text-sm font-semibold text-cyan-700 transition duration-300 hover:-translate-y-0.5 hover:bg-cyan-500/10 dark:text-cyan-300">
               <FileText size={17} /> View updated resume <ArrowUpRight size={15} />
             </a>
