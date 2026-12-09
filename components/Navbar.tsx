@@ -2,7 +2,7 @@
 
 import Link from "next/link";
 import { usePathname } from "next/navigation";
-import { useState } from "react";
+import { useEffect, useState } from "react";
 import { Menu, X, Github, Linkedin } from "lucide-react";
 import ThemeToggle from "./ThemeToggle";
 
@@ -18,73 +18,71 @@ export default function Navbar() {
   const pathname = usePathname();
   const [isMenuOpen, setIsMenuOpen] = useState(false);
 
-  return (
-    <nav className="sticky top-0 z-50 bg-white/80 dark:bg-gray-900/80 backdrop-blur-md border-b border-gray-200 dark:border-gray-800">
-      <div className="container-custom px-4 sm:px-6 lg:px-8">
-        <div className="flex justify-between items-center h-16">
-          {/* Logo */}
-          <Link href="/" className="text-2xl font-bold gradient-text">
-            SA
-          </Link>
+  useEffect(() => {
+    setIsMenuOpen(false);
+  }, [pathname]);
 
-          {/* Desktop Navigation */}
-          <div className="hidden md:flex items-center space-x-6">
-            {navLinks.map((link) => (
-              <Link
-                key={link.href}
-                href={link.href}
-                className={`transition-colors hover:text-primary-600 dark:hover:text-primary-400 ${
-                  pathname === link.href
-                    ? "text-primary-600 dark:text-primary-400 font-semibold"
-                    : "text-gray-700 dark:text-gray-300"
-                }`}
-              >
-                {link.label}
-              </Link>
-            ))}
-            <div className="flex items-center space-x-3 border-l border-gray-200 dark:border-gray-700 pl-6">
-              <a href="https://github.com/suhailahmedaamro786" target="_blank" rel="noopener noreferrer" className="text-gray-700 dark:text-gray-300 hover:text-primary-600 dark:hover:text-primary-400 transition-colors" aria-label="GitHub">
-                <Github size={20} />
-              </a>
-              <a href="https://www.linkedin.com/in/suhail-ahmed-aamro-623863279/" target="_blank" rel="noopener noreferrer" className="text-gray-700 dark:text-gray-300 hover:text-primary-600 dark:hover:text-primary-400 transition-colors" aria-label="LinkedIn">
-                <Linkedin size={20} />
-              </a>
+  useEffect(() => {
+    if (!isMenuOpen) return;
+    const closeOnEscape = (event: KeyboardEvent) => {
+      if (event.key === "Escape") setIsMenuOpen(false);
+    };
+    window.addEventListener("keydown", closeOnEscape);
+    return () => window.removeEventListener("keydown", closeOnEscape);
+  }, [isMenuOpen]);
+
+  return (
+    <nav aria-label="Main navigation" className="sticky top-0 z-50 border-b border-gray-200 bg-white/90 backdrop-blur-md dark:border-gray-800 dark:bg-gray-900/90">
+      <div className="container-custom px-4 sm:px-6 lg:px-8">
+        <div className="flex h-16 items-center justify-between">
+          <Link href="/" className="text-2xl font-bold gradient-text" aria-label="Suhail Ahmed Aamro — Home">SA</Link>
+
+          <div className="hidden items-center space-x-5 md:flex">
+            {navLinks.map((link) => {
+              const active = pathname === link.href;
+              return (
+                <Link key={link.href} href={link.href} aria-current={active ? "page" : undefined}
+                  className={`rounded-sm transition-colors hover:text-primary-600 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-cyan-500 dark:hover:text-primary-400 ${active ? "font-semibold text-primary-600 dark:text-primary-400" : "text-gray-700 dark:text-gray-300"}`}>
+                  {link.label}
+                </Link>
+              );
+            })}
+            <div className="flex items-center space-x-3 border-l border-gray-200 pl-5 dark:border-gray-700">
+              <a href="https://github.com/suhailahmedaamro786" target="_blank" rel="noopener noreferrer" aria-label="GitHub profile" className="text-gray-700 transition-colors hover:text-primary-600 dark:text-gray-300 dark:hover:text-primary-400"><Github size={20} /></a>
+              <a href="https://www.linkedin.com/in/suhail-ahmed-aamro-623863279/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn profile" className="text-gray-700 transition-colors hover:text-primary-600 dark:text-gray-300 dark:hover:text-primary-400"><Linkedin size={20} /></a>
               <ThemeToggle />
             </div>
           </div>
 
-          {/* Mobile Menu Button */}
-          <div className="flex md:hidden items-center gap-4">
+          <div className="flex items-center gap-3 md:hidden">
             <ThemeToggle />
-            <button
-              onClick={() => setIsMenuOpen(!isMenuOpen)}
-              className="text-gray-700 dark:text-gray-300"
+            <button type="button" onClick={() => setIsMenuOpen((open) => !open)}
+              className="inline-flex h-10 w-10 items-center justify-center rounded-lg text-gray-700 transition hover:bg-gray-100 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-cyan-500 dark:text-gray-200 dark:hover:bg-gray-800"
               aria-label={isMenuOpen ? "Close navigation menu" : "Open navigation menu"}
-              aria-expanded={isMenuOpen}
-              aria-controls="mobile-navigation"
-            >
-              {isMenuOpen ? <X size={24} /> : <Menu size={24} />}
+              aria-expanded={isMenuOpen} aria-controls="mobile-navigation">
+              {isMenuOpen ? <X size={23} /> : <Menu size={23} />}
             </button>
           </div>
         </div>
 
-        {/* Mobile Navigation */}
         {isMenuOpen && (
-          <div id="mobile-navigation" className="md:hidden py-4 border-t border-gray-200 dark:border-gray-800">
-            {navLinks.map((link) => (
-              <Link
-                key={link.href}
-                href={link.href}
-                onClick={() => setIsMenuOpen(false)}
-                className={`block py-2 transition-colors hover:text-primary-600 dark:hover:text-primary-400 ${
-                  pathname === link.href
-                    ? "text-primary-600 dark:text-primary-400 font-semibold"
-                    : "text-gray-700 dark:text-gray-300"
-                }`}
-              >
-                {link.label}
-              </Link>
-            ))}
+          <div id="mobile-navigation" className="border-t border-gray-200 py-4 dark:border-gray-800 md:hidden">
+            <div className="grid gap-1">
+              {navLinks.map((link) => {
+                const active = pathname === link.href;
+                return (
+                  <Link key={link.href} href={link.href} aria-current={active ? "page" : undefined}
+                    onClick={() => setIsMenuOpen(false)}
+                    className={`rounded-lg px-3 py-3 text-sm font-medium transition-colors hover:bg-gray-100 dark:hover:bg-gray-800 ${active ? "bg-primary-50 text-primary-700 dark:bg-primary-950/40 dark:text-primary-300" : "text-gray-700 dark:text-gray-200"}`}>
+                    {link.label}
+                  </Link>
+                );
+              })}
+            </div>
+            <div className="mt-3 flex items-center gap-4 border-t border-gray-200 px-3 pt-4 dark:border-gray-800">
+              <a href="https://github.com/suhailahmedaamro786" target="_blank" rel="noopener noreferrer" aria-label="GitHub profile" className="text-gray-600 hover:text-primary-600 dark:text-gray-300"><Github size={20} /></a>
+              <a href="https://www.linkedin.com/in/suhail-ahmed-aamro-623863279/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn profile" className="text-gray-600 hover:text-primary-600 dark:text-gray-300"><Linkedin size={20} /></a>
+            </div>
           </div>
         )}
       </div>
