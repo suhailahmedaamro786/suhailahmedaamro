@@ -2,80 +2,80 @@ import Link from "next/link";
 import { ArrowRight, Download, Mail, Sparkles, Code2, Layers3, Globe2 } from "lucide-react";
 
 const highlights = [
-  { value: "13+", label: "Projects listed", icon: Layers3 },
-  { value: "Next.js", label: "Web development", icon: Code2 },
-  { value: "AI + Web", label: "Focus areas", icon: Sparkles },
-  { value: "Pakistan", label: "Based in", icon: Globe2 },
+  { value: "13+", label: "Projects showcased", icon: Layers3 },
+  { value: "Next.js", label: "Modern web development", icon: Code2 },
+  { value: "AI + Web", label: "Areas of focus", icon: Sparkles },
+  { value: "Dadu, Pakistan", label: "Based in Sindh", icon: Globe2 },
 ];
 
 export default function Home() {
   return (
     <main className="overflow-hidden">
-      <section className="relative isolate min-h-[680px] flex items-center bg-slate-950 text-white">
+      <section className="relative isolate flex min-h-[620px] items-center bg-slate-950 text-white sm:min-h-[680px]">
         <div className="absolute inset-0 -z-10 home-grid opacity-30" aria-hidden="true" />
-        <div className="absolute -top-32 -right-24 -z-10 h-96 w-96 rounded-full bg-cyan-500/20 blur-3xl home-float" aria-hidden="true" />
-        <div className="absolute -bottom-40 -left-24 -z-10 h-96 w-96 rounded-full bg-blue-600/20 blur-3xl home-float-delayed" aria-hidden="true" />
-        <div className="container-custom grid w-full items-center gap-14 px-4 py-20 sm:px-6 sm:py-24 lg:grid-cols-[1.15fr_.85fr] lg:gap-10 lg:px-8 lg:py-28">
+        <div className="absolute -right-24 -top-32 -z-10 h-72 w-72 rounded-full bg-cyan-500/20 blur-3xl sm:h-96 sm:w-96 home-float" aria-hidden="true" />
+        <div className="absolute -bottom-40 -left-24 -z-10 h-72 w-72 rounded-full bg-blue-600/20 blur-3xl sm:h-96 sm:w-96 home-float-delayed" aria-hidden="true" />
+        <div className="container-custom grid w-full items-center gap-12 px-4 py-16 sm:px-6 sm:py-20 lg:grid-cols-[1.15fr_.85fr] lg:gap-10 lg:px-8 lg:py-24">
           <div className="max-w-3xl">
-            <div className="home-reveal inline-flex items-center gap-2 rounded-full border border-cyan-300/25 bg-cyan-300/10 px-4 py-2 text-sm font-medium text-cyan-200">
-              <span className="h-2 w-2 rounded-full bg-cyan-300 animate-pulse" />
-              Founder, SK DEV TEAM · Dadu, Sindh
+            <div className="home-reveal inline-flex max-w-full items-center gap-2 rounded-full border border-cyan-300/25 bg-cyan-300/10 px-3 py-2 text-xs font-medium text-cyan-200 sm:px-4 sm:text-sm">
+              <span className="h-2 w-2 shrink-0 rounded-full bg-cyan-300 animate-pulse" />
+              Founder, SK DEV TEAM <span className="hidden sm:inline">· Dadu, Sindh</span>
             </div>
-            <p className="home-reveal home-delay-1 mt-8 text-sm font-semibold uppercase tracking-[0.28em] text-slate-400">Hello, I'm</p>
-            <h1 className="home-reveal home-delay-1 mt-3 text-5xl font-bold leading-[1.08] tracking-tight sm:text-6xl lg:text-7xl">
+            <p className="home-reveal home-delay-1 mt-7 text-xs font-semibold uppercase tracking-[0.24em] text-slate-400 sm:mt-8 sm:text-sm sm:tracking-[0.28em]">Hello, I'm</p>
+            <h1 className="home-reveal home-delay-1 mt-3 text-[clamp(2.65rem,9vw,4.5rem)] font-bold leading-[1.04] tracking-tight">
               Suhail Ahmed
               <span className="mt-2 block bg-gradient-to-r from-cyan-300 via-sky-400 to-blue-500 bg-clip-text text-transparent">Aamro.</span>
             </h1>
-            <h2 className="home-reveal home-delay-2 mt-7 max-w-3xl text-xl font-semibold leading-relaxed text-slate-100 sm:text-2xl">
-              Full-Stack Developer & AI Engineer
+            <h2 className="home-reveal home-delay-2 mt-6 max-w-3xl text-lg font-semibold leading-snug text-slate-100 sm:mt-7 sm:text-2xl">
+              Full-Stack Developer <span className="text-cyan-300">&</span> AI Engineer
             </h2>
-            <p className="home-reveal home-delay-2 mt-5 max-w-2xl text-base leading-8 text-slate-300 sm:text-lg">
+            <p className="home-reveal home-delay-2 mt-4 max-w-2xl text-sm leading-7 text-slate-300 sm:mt-5 sm:text-lg sm:leading-8">
               I build responsive websites, business applications and AI-powered tools — turning practical ideas into useful digital experiences.
             </p>
-            <div className="home-reveal home-delay-3 mt-9 flex flex-wrap gap-4">
-              <Link href="/projects" className="inline-flex items-center gap-2 rounded-xl bg-cyan-400 px-6 py-3.5 font-semibold text-slate-950 shadow-lg shadow-cyan-500/20 transition duration-300 hover:-translate-y-1 hover:bg-cyan-300 focus:outline-none focus:ring-2 focus:ring-cyan-200">
+            <div className="home-reveal home-delay-3 mt-7 flex flex-col gap-3 min-[420px]:flex-row min-[420px]:flex-wrap sm:mt-9">
+              <Link href="/projects" className="inline-flex min-h-12 items-center justify-center gap-2 rounded-xl bg-cyan-400 px-5 py-3 font-semibold text-slate-950 shadow-lg shadow-cyan-500/20 transition duration-300 hover:-translate-y-1 hover:bg-cyan-300 focus:outline-none focus:ring-2 focus:ring-cyan-200 sm:px-6">
                 View my projects <ArrowRight size={18} />
               </Link>
-              <Link href="/contact" className="inline-flex items-center gap-2 rounded-xl border border-white/20 bg-white/5 px-6 py-3.5 font-semibold text-white transition duration-300 hover:-translate-y-1 hover:border-cyan-300/60 hover:bg-white/10 focus:outline-none focus:ring-2 focus:ring-cyan-200">
+              <Link href="/contact" className="inline-flex min-h-12 items-center justify-center gap-2 rounded-xl border border-white/20 bg-white/5 px-5 py-3 font-semibold text-white transition duration-300 hover:-translate-y-1 hover:border-cyan-300/60 hover:bg-white/10 focus:outline-none focus:ring-2 focus:ring-cyan-200 sm:px-6">
                 <Mail size={18} /> Contact me
               </Link>
-              <a href="/Suhail_Ahmed_Aamro_Resume_Updated.pdf" target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-2 rounded-xl px-4 py-3.5 font-medium text-slate-300 transition hover:text-white">
+              <a href="/Suhail_Ahmed_Aamro_Resume_Updated.pdf" target="_blank" rel="noopener noreferrer" className="inline-flex min-h-11 items-center justify-center gap-2 rounded-xl px-4 py-2 font-medium text-slate-300 transition hover:text-white focus:outline-none focus:ring-2 focus:ring-cyan-200">
                 <Download size={18} /> View CV
               </a>
             </div>
-            <div className="home-reveal home-delay-3 mt-12 flex flex-wrap items-center gap-x-6 gap-y-3 border-t border-white/10 pt-6 text-sm text-slate-400">
+            <div className="home-reveal home-delay-3 mt-9 flex flex-wrap items-center gap-x-5 gap-y-2 border-t border-white/10 pt-5 text-xs text-slate-400 sm:mt-12 sm:gap-x-6 sm:pt-6 sm:text-sm">
               <span>Next.js</span><span>TypeScript</span><span>Python</span><span>AI applications</span>
             </div>
           </div>
           <div className="home-reveal home-delay-3 relative mx-auto w-full max-w-md lg:ml-auto" aria-label="Development focus areas">
-            <div className="absolute -inset-5 rounded-[2rem] bg-gradient-to-br from-cyan-400/20 to-blue-600/20 blur-2xl" aria-hidden="true" />
-            <div className="home-float relative overflow-hidden rounded-[2rem] border border-white/15 bg-slate-900/85 p-5 shadow-2xl shadow-cyan-950/50 backdrop-blur-xl sm:p-7">
+            <div className="absolute -inset-4 rounded-[2rem] bg-gradient-to-br from-cyan-400/20 to-blue-600/20 blur-2xl sm:-inset-5" aria-hidden="true" />
+            <div className="home-float relative overflow-hidden rounded-[1.5rem] border border-white/15 bg-slate-900/90 p-4 shadow-2xl shadow-cyan-950/50 backdrop-blur-xl sm:rounded-[2rem] sm:p-7">
               <div className="flex items-center justify-between border-b border-white/10 pb-4">
                 <div className="flex items-center gap-2"><span className="h-2.5 w-2.5 rounded-full bg-rose-400" /><span className="h-2.5 w-2.5 rounded-full bg-amber-300" /><span className="h-2.5 w-2.5 rounded-full bg-emerald-400" /></div>
-                <span className="text-xs font-medium tracking-wide text-slate-400">DEVELOPMENT FOCUS</span>
+                <span className="text-[10px] font-medium tracking-wide text-slate-400 sm:text-xs">DEVELOPMENT FOCUS</span>
               </div>
-              <div className="py-7">
-                <p className="font-mono text-sm text-cyan-300">{"// turning ideas into products"}</p>
+              <div className="py-6 sm:py-7">
+                <p className="font-mono text-xs text-cyan-300 sm:text-sm">{ "// turning ideas into products" }</p>
                 <p className="mt-3 text-2xl font-bold tracking-tight text-white sm:text-3xl">Build. Test. <span className="text-cyan-300">Improve.</span></p>
                 <p className="mt-3 text-sm leading-6 text-slate-400">Combining modern web development, Python and applied AI to build useful products.</p>
               </div>
-              <div className="grid grid-cols-2 gap-3">
-                {[["01","Frontend","React · Next.js"],["02","Programming","Python"],["03","Type-safe UI","TypeScript"],["04","AI Projects","Assistants · Tools"]].map(([num,title,detail]) => (
-                  <div key={num} className="rounded-xl border border-white/10 bg-white/[0.04] p-4 transition duration-300 hover:-translate-y-1 hover:border-cyan-300/40 hover:bg-cyan-300/[0.06]">
+              <div className="grid grid-cols-2 gap-2.5 sm:gap-3">
+                {[[ "01", "Frontend", "React · Next.js" ], [ "02", "Programming", "Python" ], [ "03", "Type-safe UI", "TypeScript" ], [ "04", "AI Projects", "Assistants · Tools" ]].map(([num, title, detail]) => (
+                  <div key={num} className="min-w-0 rounded-xl border border-white/10 bg-white/[0.04] p-3 transition duration-300 hover:-translate-y-1 hover:border-cyan-300/40 hover:bg-cyan-300/[0.06] sm:p-4">
                     <span className="font-mono text-xs text-cyan-400">{num}</span>
                     <h3 className="mt-2 text-sm font-semibold text-white">{title}</h3>
-                    <p className="mt-1 text-xs text-slate-400">{detail}</p>
+                    <p className="mt-1 break-words text-[11px] text-slate-400 sm:text-xs">{detail}</p>
                   </div>
                 ))}
               </div>
-              <div className="mt-5 flex items-center justify-between rounded-xl bg-cyan-400/10 px-4 py-3">
+              <div className="mt-4 flex items-center justify-between rounded-xl bg-cyan-400/10 px-3 py-3 sm:mt-5 sm:px-4">
                 <span className="text-xs font-medium text-cyan-100">Founder · SK DEV TEAM</span>
                 <Sparkles size={17} className="text-cyan-300" />
               </div>
             </div>
           </div>
         </div>
-        <div className="pointer-events-none absolute bottom-8 right-8 hidden text-right text-xs uppercase tracking-[0.25em] text-slate-500 lg:block">Build · Learn · Improve</div>
+        <div className="pointer-events-none absolute bottom-8 right-8 hidden text-right text-xs uppercase tracking-[0.25em] text-slate-500 xl:block">Build · Learn · Improve</div>
       </section>
 
       <section className="section-padding bg-white dark:bg-gray-950">
