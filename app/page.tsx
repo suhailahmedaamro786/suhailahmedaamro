@@ -11,28 +11,28 @@ const highlights = [
 export default function Home() {
   return (
     <main className="overflow-hidden">
-      <section className="relative isolate flex min-h-[620px] items-center bg-slate-950 text-white sm:min-h-[680px] lg:min-h-[620px]">
+      <section className="relative isolate flex min-h-[620px] items-center bg-slate-950 text-white sm:min-h-[680px] lg:min-h-[min(760px,calc(100svh-4rem))] xl:min-h-[700px]">
         <div className="absolute inset-0 -z-10 home-grid opacity-30" aria-hidden="true" />
         <div className="absolute -right-24 -top-32 -z-10 h-72 w-72 rounded-full bg-cyan-500/20 blur-3xl sm:h-96 sm:w-96 home-float" aria-hidden="true" />
         <div className="absolute -bottom-40 -left-24 -z-10 h-72 w-72 rounded-full bg-blue-600/20 blur-3xl sm:h-96 sm:w-96 home-float-delayed" aria-hidden="true" />
-        <div className="container-custom grid w-full items-center gap-12 px-4 py-16 sm:px-6 sm:py-20 lg:grid-cols-[1.15fr_.85fr] lg:gap-8 lg:px-8 lg:py-12">
+        <div className="container-custom grid w-full items-center gap-10 px-4 py-14 sm:px-6 sm:py-16 lg:grid-cols-[1.12fr_.88fr] lg:gap-10 lg:px-8 lg:py-10 xl:gap-14">
           <div className="max-w-3xl">
             <div className="home-reveal inline-flex max-w-full items-center gap-2 rounded-full border border-cyan-300/25 bg-cyan-300/10 px-3 py-2 text-xs font-medium text-cyan-200 sm:px-4 sm:text-sm">
               <span className="h-2 w-2 shrink-0 rounded-full bg-cyan-300 animate-pulse" />
               Founder, SK DEV TEAM <span className="hidden sm:inline">· Dadu, Sindh</span>
             </div>
-            <p className="home-reveal home-delay-1 mt-7 text-xs font-semibold uppercase tracking-[0.24em] text-slate-400 sm:mt-8 sm:text-sm sm:tracking-[0.28em]">Hello, I'm</p>
+            <p className="home-reveal home-delay-1 mt-5 text-xs font-semibold uppercase tracking-[0.24em] text-slate-400 sm:mt-6 sm:text-sm sm:tracking-[0.28em]">Hello, I'm</p>
             <h1 className="home-reveal home-delay-1 mt-3 text-[clamp(2.65rem,9vw,4.5rem)] font-bold leading-[1.04] tracking-tight">
               Suhail Ahmed
               <span className="mt-2 block bg-gradient-to-r from-cyan-300 via-sky-400 to-blue-500 bg-clip-text text-transparent">Aamro.</span>
             </h1>
-            <h2 className="home-reveal home-delay-2 mt-6 max-w-3xl text-lg font-semibold leading-snug text-slate-100 sm:mt-7 sm:text-2xl">
+            <h2 className="home-reveal home-delay-2 mt-5 max-w-3xl text-lg font-semibold leading-snug text-slate-100 sm:mt-6 sm:text-2xl">
               Full-Stack Developer <span className="text-cyan-300">&</span> AI Engineer
             </h2>
-            <p className="home-reveal home-delay-2 mt-4 max-w-2xl text-sm leading-7 text-slate-300 sm:mt-5 sm:text-lg sm:leading-8">
+            <p className="home-reveal home-delay-2 mt-3 max-w-2xl text-sm leading-7 text-slate-300 sm:mt-4 sm:text-lg sm:leading-8">
               I build responsive websites, business applications and AI-powered tools — turning practical ideas into useful digital experiences.
             </p>
-            <div className="home-reveal home-delay-3 mt-7 flex flex-col gap-3 min-[420px]:flex-row min-[420px]:flex-wrap sm:mt-9">
+            <div className="home-reveal home-delay-3 mt-6 flex flex-col gap-3 min-[420px]:flex-row min-[420px]:flex-wrap sm:mt-7">
               <Link href="/projects" className="inline-flex min-h-12 items-center justify-center gap-2 rounded-xl bg-cyan-400 px-5 py-3 font-semibold text-slate-950 shadow-lg shadow-cyan-500/20 transition duration-300 hover:-translate-y-1 hover:bg-cyan-300 focus:outline-none focus:ring-2 focus:ring-cyan-200 sm:px-6">
                 View my projects <ArrowRight size={18} />
               </Link>
@@ -43,18 +43,18 @@ export default function Home() {
                 <Download size={18} /> View CV
               </a>
             </div>
-            <div className="home-reveal home-delay-3 mt-9 flex flex-wrap items-center gap-x-5 gap-y-2 border-t border-white/10 pt-5 text-xs text-slate-400 sm:mt-12 sm:gap-x-6 sm:pt-6 sm:text-sm">
+            <div className="home-reveal home-delay-3 mt-7 flex flex-wrap items-center gap-x-5 gap-y-2 border-t border-white/10 pt-4 text-xs text-slate-400 sm:mt-9 sm:gap-x-6 sm:pt-5 sm:text-sm">
               <span>Next.js</span><span>TypeScript</span><span>Python</span><span>AI applications</span>
             </div>
           </div>
-          <div className="home-reveal home-delay-3 relative mx-auto w-full max-w-md lg:ml-auto" aria-label="Development focus areas">
+          <div className="home-reveal home-delay-3 relative mx-auto w-full max-w-md lg:ml-auto lg:max-w-[min(100%,420px)]" aria-label="Development focus areas">
             <div className="absolute -inset-4 rounded-[2rem] bg-gradient-to-br from-cyan-400/20 to-blue-600/20 blur-2xl sm:-inset-5" aria-hidden="true" />
-            <div className="home-float relative overflow-hidden rounded-[1.5rem] border border-white/15 bg-slate-900/90 p-4 shadow-2xl shadow-cyan-950/50 backdrop-blur-xl sm:rounded-[2rem] sm:p-7">
+            <div className="home-float relative overflow-hidden rounded-[1.5rem] border border-cyan-300/20 bg-gradient-to-br from-slate-900/95 via-slate-900/90 to-blue-950/90 p-4 shadow-2xl shadow-cyan-950/50 backdrop-blur-xl transition duration-500 hover:border-cyan-300/40 sm:rounded-[2rem] sm:p-6 lg:p-5 xl:p-6">
               <div className="flex items-center justify-between border-b border-white/10 pb-4">
                 <div className="flex items-center gap-2"><span className="h-2.5 w-2.5 rounded-full bg-rose-400" /><span className="h-2.5 w-2.5 rounded-full bg-amber-300" /><span className="h-2.5 w-2.5 rounded-full bg-emerald-400" /></div>
                 <span className="text-[10px] font-medium tracking-wide text-slate-400 sm:text-xs">DEVELOPMENT FOCUS</span>
               </div>
-              <div className="py-5 sm:py-5">
+              <div className="py-4 sm:py-4">
                 <p className="font-mono text-xs text-cyan-300 sm:text-sm">{ "// turning ideas into products" }</p>
                 <p className="mt-2 text-2xl font-bold tracking-tight text-white sm:text-3xl">Build. Test. <span className="text-cyan-300">Improve.</span></p>
                 <p className="mt-2 text-sm leading-6 text-slate-400">Combining modern web development, Python and applied AI to build useful products.</p>
@@ -68,7 +68,7 @@ export default function Home() {
                   </div>
                 ))}
               </div>
-              <div className="mt-3 flex items-center justify-between rounded-xl bg-cyan-400/10 px-3 py-3 sm:mt-5 sm:px-4">
+              <div className="mt-3 flex items-center justify-between rounded-xl bg-cyan-400/10 px-3 py-2.5 sm:mt-4 sm:px-4">
                 <span className="text-xs font-medium text-cyan-100">Founder · SK DEV TEAM</span>
                 <Sparkles size={17} className="text-cyan-300" />
               </div>
