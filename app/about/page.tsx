@@ -1,5 +1,4 @@
-"use client";
-
+import type { Metadata } from "next";
 import {
   Award,
   BadgeCheck,
@@ -12,6 +11,13 @@ import {
   MapPin,
   Sparkles,
 } from "lucide-react";
+
+export const metadata: Metadata = {
+  title: "About | Suhail Ahmed Aamro",
+  description: "Learn about Suhail Ahmed Aamro, Founder of SK DEV TEAM, his education, professional training and journey in software development and AI.",
+  alternates: { canonical: "/about" },
+  openGraph: { title: "About Suhail Ahmed Aamro", description: "Education, training and development journey of Suhail Ahmed Aamro.", url: "/about", type: "profile" },
+};
 
 const qualifications = [
   {
@@ -81,7 +87,7 @@ const languages = [
 
 export default function About() {
   return (
-    <main className="min-h-screen overflow-hidden bg-[#070b14] text-slate-100">
+    <div className="min-h-screen overflow-hidden bg-[#070b14] text-slate-100">
       <section className="relative border-b border-white/10 px-5 pb-16 pt-20 sm:px-8 sm:pb-24 sm:pt-28">
         <div className="pointer-events-none absolute inset-0 about-grid opacity-50" />
         <div className="pointer-events-none absolute -right-32 top-0 h-96 w-96 rounded-full bg-cyan-500/10 blur-3xl about-float" />
@@ -203,6 +209,6 @@ export default function About() {
           </div>
         </div>
       </section>
-    </main>
+    </div>
   );
 }
