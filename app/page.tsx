@@ -3,7 +3,7 @@ import Link from "next/link";
 import { ArrowRight, Download, Mail, Sparkles, Code2, Layers3, Globe2 } from "lucide-react";
 
 export const metadata: Metadata = {
-  title: "Home | Full-Stack Developer & AI Engineer",
+  title: "Home",
   description: "Portfolio of Suhail Ahmed Aamro, Founder of SK DEV TEAM in Dadu, Pakistan. Explore full-stack web development, AI applications and software projects.",
   alternates: { canonical: "/" },
   openGraph: { title: "Suhail Ahmed Aamro | Developer & AI Engineer", description: "Explore web, AI and software projects by Suhail Ahmed Aamro.", url: "/", type: "website" },
