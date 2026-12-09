@@ -128,7 +128,6 @@ export default function Skills() {
                 { name: "Docusaurus", emoji: "🦖", color: "from-green-400 to-emerald-600" },
                 { name: "Stripe", emoji: "💳", color: "from-purple-600 to-indigo-600" },
                 { name: "Neon", emoji: "⚡", color: "from-cyan-400 to-blue-500" },
-                { name: "Clark", emoji: "📊", color: "from-orange-400 to-red-500" },
                 { name: "MS Office", emoji: "📊", color: "from-blue-500 to-indigo-600" },
               ].map((tech, index) => (
                 <div
