@@ -3,7 +3,7 @@ import { ExternalLink } from "lucide-react";
 import Image from "next/image";
 
 export const metadata: Metadata = {
-  title: "Projects & Case Studies | Suhail Ahmed Aamro",
+  title: "Projects & Case Studies",
   description: "Explore 13 portfolio projects, selected case studies, technology stacks and live demos by Suhail Ahmed Aamro.",
   openGraph: {
     title: "Projects | Suhail Ahmed",
