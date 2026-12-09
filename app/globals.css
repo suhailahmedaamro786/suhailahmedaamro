@@ -122,3 +122,14 @@ img, video, iframe { max-width: 100%; }
     transition-duration: .01ms !important;
   }
 }
+
+
+/* Refined site-wide motion: restrained, smooth and GPU-friendly */
+@keyframes brand-glow { 0%,100% { box-shadow: 0 0 0 rgba(34,211,238,0); } 50% { box-shadow: 0 0 24px rgba(34,211,238,.12); } }
+@keyframes soft-enter { from { opacity: 0; transform: translateY(12px); } to { opacity: 1; transform: translateY(0); } }
+nav { animation: soft-enter .45s ease-out both; }
+nav a, nav button { transition: color .22s ease, background-color .22s ease, transform .22s ease, border-color .22s ease; }
+nav a:focus-visible, nav button:focus-visible { border-radius: .5rem; }
+.project-card, .skill-card { will-change: transform; }
+.project-card:hover, .skill-card:hover { transition: transform .28s cubic-bezier(.2,.7,.2,1), box-shadow .28s ease, border-color .28s ease; }
+@media (prefers-reduced-motion: reduce) { nav { animation: none; } .project-card, .skill-card { will-change: auto; } }
