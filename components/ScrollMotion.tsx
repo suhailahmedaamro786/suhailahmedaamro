@@ -9,7 +9,7 @@ export default function ScrollMotion({ children }: { children: ReactNode }) {
 
     // The page content is rendered inside the shared layout's main landmark.
     const targets = document.querySelectorAll<HTMLElement>(
-      "#main-content > main section, #main-content > main article, footer .container-custom > div"
+      "#main-content section, #main-content article, footer .container-custom > div"
     );
 
     if (!("IntersectionObserver" in window)) {
