@@ -1,6 +1,12 @@
-"use client";
-
+import type { Metadata } from "next";
 import { Code2, Database, BrainCircuit, Wrench, BriefcaseBusiness, MessageSquare } from "lucide-react";
+
+export const metadata: Metadata = {
+  title: "Skills & Technologies | Suhail Ahmed Aamro",
+  description: "Explore Suhail Ahmed Aamro's development toolkit across frontend, backend, Python, AI applications, databases and developer tools.",
+  alternates: { canonical: "/skills" },
+  openGraph: { title: "Skills & Technologies | Suhail Ahmed Aamro", description: "Technologies and tools used across web development, Python and AI projects.", url: "/skills", type: "website" },
+};
 
 const categories = [
   {
@@ -45,7 +51,7 @@ const learningNow = ["Strengthening JavaScript & TypeScript", "Improving Python 
 
 export default function Skills() {
   return (
-    <main className="min-h-screen overflow-hidden">
+    <div className="min-h-screen overflow-hidden">
       <section className="relative isolate bg-slate-950 px-4 py-20 text-white sm:px-6 sm:py-24 lg:px-8">
         <div className="absolute inset-0 -z-10 home-grid opacity-30" aria-hidden="true" />
         <div className="container-custom mx-auto max-w-5xl text-center">
@@ -109,6 +115,6 @@ export default function Skills() {
           </div>
         </div>
       </section>
-    </main>
+    </div>
   );
 }
