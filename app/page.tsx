@@ -1,5 +1,13 @@
+import type { Metadata } from "next";
 import Link from "next/link";
 import { ArrowRight, Download, Mail, Sparkles, Code2, Layers3, Globe2 } from "lucide-react";
+
+export const metadata: Metadata = {
+  title: "Home | Full-Stack Developer & AI Engineer",
+  description: "Portfolio of Suhail Ahmed Aamro, Founder of SK DEV TEAM in Dadu, Pakistan. Explore full-stack web development, AI applications and software projects.",
+  alternates: { canonical: "/" },
+  openGraph: { title: "Suhail Ahmed Aamro | Developer & AI Engineer", description: "Explore web, AI and software projects by Suhail Ahmed Aamro.", url: "/", type: "website" },
+};
 
 const highlights = [
   { value: "13+", label: "Projects showcased", icon: Layers3 },
@@ -10,7 +18,7 @@ const highlights = [
 
 export default function Home() {
   return (
-    <main className="overflow-hidden">
+    <div className="overflow-hidden">
       <section className="relative isolate flex min-h-[620px] items-center bg-slate-950 text-white sm:min-h-[680px] lg:min-h-[min(760px,calc(100svh-4rem))] xl:min-h-[700px]">
         <div className="absolute inset-0 -z-10 home-grid opacity-30" aria-hidden="true" />
         <div className="absolute -right-24 -top-32 -z-10 h-72 w-72 rounded-full bg-cyan-500/20 blur-3xl sm:h-96 sm:w-96 home-float" aria-hidden="true" />
@@ -132,6 +140,6 @@ export default function Home() {
           </div>
         </div>
       </section>
-    </main>
+    </div>
   );
 }
