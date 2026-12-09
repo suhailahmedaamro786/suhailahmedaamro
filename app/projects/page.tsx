@@ -150,6 +150,45 @@ export default function Projects() {
           </div>
         </div>
       </section>
+      <section className="section-padding bg-slate-950 text-white">
+        <div className="container-custom">
+          <div className="mx-auto mb-10 max-w-3xl text-center">
+            <p className="text-sm font-semibold uppercase tracking-[0.2em] text-cyan-300">Selected case studies</p>
+            <h2 className="mt-3 text-3xl font-bold sm:text-4xl">How I approach real project work</h2>
+            <p className="mt-4 leading-7 text-slate-300">A closer look at the problem space, implementation focus and user-facing capabilities of selected portfolio projects. Details are limited to the features represented in each project description.</p>
+          </div>
+          <div className="grid gap-6 lg:grid-cols-3">
+            <article className="flex flex-col rounded-2xl border border-white/10 bg-white/[.04] p-6">
+              <span className="text-xs font-semibold uppercase tracking-wider text-cyan-300">01 · Restaurant / Ordering</span>
+              <h3 className="mt-3 text-xl font-bold">D-Pizza</h3>
+              <p className="mt-3 text-sm leading-6 text-slate-300"><strong className="text-white">Project need:</strong> Give customers a simple way to explore restaurant menu categories and start an order without creating an account.</p>
+              <p className="mt-3 text-sm leading-6 text-slate-300"><strong className="text-white">Implementation focus:</strong> A restaurant website with menu presentation and WhatsApp-based order handoff.</p>
+              <div className="mt-4 flex flex-wrap gap-2">{["Next.js","React","Sanity CMS","WhatsApp"].map((tag) => <span key={tag} className="rounded-full bg-white/10 px-2.5 py-1 text-xs text-cyan-100">{tag}</span>)}</div>
+              <a href="https://www.d-pizza.shop/" target="_blank" rel="noopener noreferrer" className="mt-auto inline-flex items-center gap-2 pt-6 text-sm font-semibold text-cyan-300 hover:text-white">Explore live project <ExternalLink size={15}/></a>
+            </article>
+            <article className="flex flex-col rounded-2xl border border-white/10 bg-white/[.04] p-6">
+              <span className="text-xs font-semibold uppercase tracking-wider text-cyan-300">02 · Healthcare / Education</span>
+              <h3 className="mt-3 text-xl font-bold">Aspire Health International</h3>
+              <p className="mt-3 text-sm leading-6 text-slate-300"><strong className="text-white">Project need:</strong> Present nursing education, admissions and licensure preparation information in one digital platform.</p>
+              <p className="mt-3 text-sm leading-6 text-slate-300"><strong className="text-white">Implementation focus:</strong> Online applications, application tracking, administrative workflows and an AI voice guide.</p>
+              <div className="mt-4 flex flex-wrap gap-2">{["Next.js","TypeScript","Supabase","PostgreSQL","AI voice"].map((tag) => <span key={tag} className="rounded-full bg-white/10 px-2.5 py-1 text-xs text-cyan-100">{tag}</span>)}</div>
+              <a href="https://aspire-health-international.vercel.app/" target="_blank" rel="noopener noreferrer" className="mt-auto inline-flex items-center gap-2 pt-6 text-sm font-semibold text-cyan-300 hover:text-white">Explore live project <ExternalLink size={15}/></a>
+            </article>
+            <article className="flex flex-col rounded-2xl border border-white/10 bg-white/[.04] p-6">
+              <span className="text-xs font-semibold uppercase tracking-wider text-cyan-300">03 · School ERP</span>
+              <h3 className="mt-3 text-xl font-bold">NPSD School ERP</h3>
+              <p className="mt-3 text-sm leading-6 text-slate-300"><strong className="text-white">Project need:</strong> Organize school workflows for students, teachers and administrators through separate portals.</p>
+              <p className="mt-3 text-sm leading-6 text-slate-300"><strong className="text-white">Implementation focus:</strong> Admissions, attendance, results, digital ID cards and role-based access across portal experiences.</p>
+              <div className="mt-4 flex flex-wrap gap-2">{["Next.js","TypeScript","Supabase","PostgreSQL","QR"].map((tag) => <span key={tag} className="rounded-full bg-white/10 px-2.5 py-1 text-xs text-cyan-100">{tag}</span>)}</div>
+              <div className="mt-auto flex flex-wrap gap-3 pt-6">
+                <a href="https://student-portal-chi-navy.vercel.app/" target="_blank" rel="noopener noreferrer" className="text-sm font-semibold text-cyan-300 hover:text-white">Student ↗</a>
+                <a href="https://npsd-teacher.vercel.app/" target="_blank" rel="noopener noreferrer" className="text-sm font-semibold text-cyan-300 hover:text-white">Teacher ↗</a>
+                <a href="https://npsd-admin-dashboard.vercel.app/" target="_blank" rel="noopener noreferrer" className="text-sm font-semibold text-cyan-300 hover:text-white">Admin ↗</a>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
       <section className="section-padding">
         <div className="container-custom">
           <div className="mb-7 flex flex-wrap items-center justify-between gap-3">
