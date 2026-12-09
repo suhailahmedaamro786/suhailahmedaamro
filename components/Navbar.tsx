@@ -1,6 +1,7 @@
 "use client";
 
 import Link from "next/link";
+import Image from "next/image";
 import { usePathname } from "next/navigation";
 import { useEffect, useState } from "react";
 import { Menu, X, Github, Linkedin } from "lucide-react";
@@ -32,17 +33,17 @@ export default function Navbar() {
   }, [isMenuOpen]);
 
   return (
-    <nav aria-label="Main navigation" className="sticky top-0 z-50 border-b border-gray-200 bg-white/90 backdrop-blur-md dark:border-gray-800 dark:bg-gray-900/90">
+    <nav aria-label="Main navigation" className="sticky top-0 z-50 border-b border-gray-200/80 bg-white/90 shadow-sm shadow-slate-900/5 backdrop-blur-xl transition-colors duration-300 dark:border-gray-800/80 dark:bg-gray-900/90">
       <div className="container-custom px-4 sm:px-6 lg:px-8">
         <div className="flex h-16 items-center justify-between">
-          <Link href="/" className="text-2xl font-bold gradient-text" aria-label="Suhail Ahmed Aamro — Home">SA</Link>
+          <Link href="/" className="group inline-flex items-center gap-2 rounded-xl focus-visible:outline focus-visible:outline-2 focus-visible:outline-cyan-500" aria-label="Suhail Ahmed Aamro — Home"><Image src="/sa-logo.svg" alt="SA — Suhail Ahmed Aamro" width={42} height={42} priority className="h-10 w-10 rounded-xl shadow-lg shadow-cyan-500/10 transition duration-300 group-hover:scale-105 group-hover:rotate-3 group-hover:shadow-cyan-500/30" /><span className="hidden text-sm font-bold tracking-wide text-gray-800 transition-colors group-hover:text-cyan-500 dark:text-gray-100 sm:inline">Suhail Ahmed <span className="text-cyan-500">Aamro</span></span></Link>
 
           <div className="hidden items-center space-x-5 md:flex">
             {navLinks.map((link) => {
               const active = pathname === link.href;
               return (
                 <Link key={link.href} href={link.href} aria-current={active ? "page" : undefined}
-                  className={`rounded-sm transition-colors hover:text-primary-600 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-cyan-500 dark:hover:text-primary-400 ${active ? "font-semibold text-primary-600 dark:text-primary-400" : "text-gray-700 dark:text-gray-300"}`}>
+                  className={`relative rounded-sm py-2 transition-all duration-300 hover:-translate-y-0.5 hover:text-primary-600 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-cyan-500 dark:hover:text-primary-400 ${active ? "font-semibold text-primary-600 dark:text-primary-400" : "text-gray-700 dark:text-gray-300"}`}>
                   {link.label}
                 </Link>
               );
