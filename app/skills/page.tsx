@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import { Code2, Database, BrainCircuit, Wrench, BriefcaseBusiness, MessageSquare } from "lucide-react";
 
 export const metadata: Metadata = {
-  title: "Skills & Technologies | Suhail Ahmed Aamro",
+  title: "Skills & Technologies",
   description: "Explore Suhail Ahmed Aamro's development toolkit across frontend, backend, Python, AI applications, databases and developer tools.",
   alternates: { canonical: "/skills" },
   openGraph: { title: "Skills & Technologies | Suhail Ahmed Aamro", description: "Technologies and tools used across web development, Python and AI projects.", url: "/skills", type: "website" },
