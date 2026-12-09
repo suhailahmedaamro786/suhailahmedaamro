@@ -4,7 +4,7 @@ import Image from "next/image";
 
 export const metadata: Metadata = {
   title: "Projects & Case Studies | Suhail Ahmed Aamro",
-  description: "Explore 13 portfolio projects, selected case studies, technology stacks and live demos by Suhail Ahmed Aamro."
+  description: "Explore 13 portfolio projects, selected case studies, technology stacks and live demos by Suhail Ahmed Aamro.",
   openGraph: {
     title: "Projects | Suhail Ahmed",
     description: "Selected software projects with live demos and technology details.",
