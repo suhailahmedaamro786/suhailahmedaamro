@@ -1,6 +1,6 @@
 "use client";
 
-import { Code, Palette, Server, Briefcase, MessageSquare } from "lucide-react";
+import { Code, Server, Briefcase, MessageSquare } from "lucide-react";
 
 export default function Skills() {
   const skillCategories = [
@@ -8,51 +8,51 @@ export default function Skills() {
       title: "Frontend Development",
       icon: <Code className="text-primary-600 dark:text-primary-400" size={32} />,
       skills: [
-        { name: "HTML5", level: 90 },
-        { name: "CSS3", level: 85 },
-        { name: "Tailwind CSS", level: 90 },
-        { name: "React.js", level: 85 },
-        { name: "Next.js", level: 85 },
-        { name: "TypeScript", level: 80 },
+        { name: "HTML5" },
+        { name: "CSS3" },
+        { name: "Tailwind CSS" },
+        { name: "React.js" },
+        { name: "Next.js" },
+        { name: "TypeScript" },
       ],
     },
     {
       title: "Backend & Tools",
       icon: <Server className="text-primary-600 dark:text-primary-400" size={32} />,
       skills: [
-        { name: "Python (Complete)", level: 90 },
-        { name: "Node.js", level: 80 },
-        { name: "Sanity CMS", level: 75 },
-        { name: "Streamlit", level: 85 },
-        { name: "MongoDB", level: 75 },
-        { name: "PostgreSQL (Neon)", level: 70 },
-        { name: "Google Colab", level: 85 },
-        { name: "Firebase", level: 75 },
-        { name: "Git & GitHub", level: 85 },
-        { name: "Vercel", level: 90 },
-        { name: "Docusaurus", level: 70 },
+        { name: "Python" },
+        { name: "Node.js" },
+        { name: "Sanity CMS" },
+        { name: "Streamlit" },
+        { name: "MongoDB" },
+        { name: "PostgreSQL (Neon)" },
+        { name: "Google Colab" },
+        { name: "Firebase" },
+        { name: "Git & GitHub" },
+        { name: "Vercel" },
+        { name: "Docusaurus" },
       ],
     },
     {
       title: "Office & Professional",
       icon: <Briefcase className="text-primary-600 dark:text-primary-400" size={32} />,
       skills: [
-        { name: "MS Word", level: 95 },
-        { name: "MS Excel", level: 90 },
-        { name: "MS PowerPoint", level: 90 },
-        { name: "MS Outlook", level: 85 },
-        { name: "Documentation", level: 90 },
+        { name: "MS Word" },
+        { name: "MS Excel" },
+        { name: "MS PowerPoint" },
+        { name: "MS Outlook" },
+        { name: "Documentation" },
       ],
     },
     {
       title: "Soft Skills",
       icon: <MessageSquare className="text-primary-600 dark:text-primary-400" size={32} />,
       skills: [
-        { name: "Communication", level: 90 },
-        { name: "Teamwork", level: 95 },
-        { name: "Problem Solving", level: 85 },
-        { name: "Time Management", level: 85 },
-        { name: "Adaptability", level: 90 },
+        { name: "Communication" },
+        { name: "Teamwork" },
+        { name: "Problem Solving" },
+        { name: "Time Management" },
+        { name: "Adaptability" },
       ],
     },
   ];
@@ -63,11 +63,12 @@ export default function Skills() {
       <section className="section-padding bg-gradient-to-br from-primary-50 to-blue-50 dark:from-gray-900 dark:to-gray-800">
         <div className="container-custom">
           <div className="max-w-4xl mx-auto text-center">
+            <p className="mb-3 text-sm font-semibold uppercase tracking-[0.2em] text-primary-600 dark:text-primary-400">Technical toolkit</p>
             <h1 className="text-4xl sm:text-5xl font-bold mb-6">
-              My <span className="gradient-text">Skills</span>
+              Skills & <span className="gradient-text">Technologies</span>
             </h1>
             <p className="text-lg text-gray-700 dark:text-gray-300">
-              A comprehensive overview of my technical and professional competencies
+              Technologies and tools I have worked with, practiced and continue to develop.
             </p>
           </div>
         </div>
@@ -76,6 +77,9 @@ export default function Skills() {
       {/* Skills Categories */}
       <section className="section-padding">
         <div className="container-custom">
+          <div className="mb-10 rounded-2xl border border-primary-200 bg-primary-50 p-5 text-sm leading-6 text-primary-900 dark:border-primary-900 dark:bg-primary-950/40 dark:text-primary-100">
+            Skill levels are not represented as percentages. This page focuses on tools and areas I have practiced and used in projects, while I continue improving my engineering fundamentals.
+          </div>
           <div className="space-y-16">
             {skillCategories.map((category, categoryIndex) => (
               <div key={categoryIndex} className="max-w-4xl mx-auto">
@@ -83,28 +87,11 @@ export default function Skills() {
                   {category.icon}
                   <h2 className="text-3xl font-bold">{category.title}</h2>
                 </div>
-                <div className="grid gap-6">
-                  {category.skills.map((skill, skillIndex) => (
-                    <div
-                      key={skillIndex}
-                      className="bg-white dark:bg-gray-800 rounded-lg p-6 border border-gray-200 dark:border-gray-700 hover:shadow-md transition-shadow"
-                    >
-                      <div className="flex justify-between items-center mb-3">
-                        <span className="text-lg font-semibold">{skill.name}</span>
-                        <span className="text-sm font-medium text-primary-600 dark:text-primary-400">
-                          {skill.level}%
-                        </span>
-                      </div>
-                      <div className="w-full bg-gray-200 dark:bg-gray-700 rounded-full h-3 overflow-hidden">
-                        <div
-                          className="bg-gradient-to-r from-primary-600 to-blue-500 h-3 rounded-full transition-all duration-1000 ease-out"
-                          style={{
-                            width: `${skill.level}%`,
-                            animation: `growWidth 1s ease-out ${skillIndex * 0.1}s forwards`,
-                          }}
-                        />
-                      </div>
-                    </div>
+                <div className="flex flex-wrap gap-3">
+                  {category.skills.map((skill) => (
+                    <span key={skill.name} className="rounded-xl border border-gray-200 bg-white px-4 py-3 text-sm font-medium text-gray-800 shadow-sm transition duration-200 hover:-translate-y-0.5 hover:border-cyan-400 hover:shadow-md dark:border-gray-700 dark:bg-gray-800 dark:text-gray-100">
+                      {skill.name}
+                    </span>
                   ))}
                 </div>
               </div>
@@ -162,12 +149,6 @@ export default function Skills() {
       </section>
 
       <style jsx>{`
-        @keyframes growWidth {
-          from {
-            width: 0%;
-          }
-        }
-
         @keyframes fadeInUp {
           from {
             opacity: 0;
