@@ -66,8 +66,7 @@ export default function Navbar() {
           </div>
         </div>
 
-        {isMenuOpen && (
-          <div id="mobile-navigation" className="border-t border-gray-200 py-4 dark:border-gray-800 md:hidden">
+        <div id="mobile-navigation" aria-label="Mobile navigation" hidden={!isMenuOpen} className="w-full border-t border-gray-200 py-4 dark:border-gray-800 md:hidden">
             <div className="grid gap-1">
               {navLinks.map((link) => {
                 const active = pathname === link.href;
@@ -84,8 +83,7 @@ export default function Navbar() {
               <a href="https://github.com/suhailahmedaamro786" target="_blank" rel="noopener noreferrer" aria-label="GitHub profile" className="text-gray-600 hover:text-primary-600 dark:text-gray-300"><Github size={20} /></a>
               <a href="https://www.linkedin.com/in/suhail-ahmed-aamro-623863279/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn profile" className="text-gray-600 hover:text-primary-600 dark:text-gray-300"><Linkedin size={20} /></a>
             </div>
-          </div>
-        )}
+        </div>
       </div>
     </nav>
   );
