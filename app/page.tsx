@@ -11,11 +11,11 @@ const highlights = [
 export default function Home() {
   return (
     <main className="overflow-hidden">
-      <section className="relative isolate flex min-h-[620px] items-center bg-slate-950 text-white sm:min-h-[680px]">
+      <section className="relative isolate flex min-h-[620px] items-center bg-slate-950 text-white sm:min-h-[680px] lg:min-h-[620px]">
         <div className="absolute inset-0 -z-10 home-grid opacity-30" aria-hidden="true" />
         <div className="absolute -right-24 -top-32 -z-10 h-72 w-72 rounded-full bg-cyan-500/20 blur-3xl sm:h-96 sm:w-96 home-float" aria-hidden="true" />
         <div className="absolute -bottom-40 -left-24 -z-10 h-72 w-72 rounded-full bg-blue-600/20 blur-3xl sm:h-96 sm:w-96 home-float-delayed" aria-hidden="true" />
-        <div className="container-custom grid w-full items-center gap-12 px-4 py-16 sm:px-6 sm:py-20 lg:grid-cols-[1.15fr_.85fr] lg:gap-10 lg:px-8 lg:py-24">
+        <div className="container-custom grid w-full items-center gap-12 px-4 py-16 sm:px-6 sm:py-20 lg:grid-cols-[1.15fr_.85fr] lg:gap-8 lg:px-8 lg:py-12">
           <div className="max-w-3xl">
             <div className="home-reveal inline-flex max-w-full items-center gap-2 rounded-full border border-cyan-300/25 bg-cyan-300/10 px-3 py-2 text-xs font-medium text-cyan-200 sm:px-4 sm:text-sm">
               <span className="h-2 w-2 shrink-0 rounded-full bg-cyan-300 animate-pulse" />
@@ -54,10 +54,10 @@ export default function Home() {
                 <div className="flex items-center gap-2"><span className="h-2.5 w-2.5 rounded-full bg-rose-400" /><span className="h-2.5 w-2.5 rounded-full bg-amber-300" /><span className="h-2.5 w-2.5 rounded-full bg-emerald-400" /></div>
                 <span className="text-[10px] font-medium tracking-wide text-slate-400 sm:text-xs">DEVELOPMENT FOCUS</span>
               </div>
-              <div className="py-6 sm:py-7">
+              <div className="py-5 sm:py-5">
                 <p className="font-mono text-xs text-cyan-300 sm:text-sm">{ "// turning ideas into products" }</p>
-                <p className="mt-3 text-2xl font-bold tracking-tight text-white sm:text-3xl">Build. Test. <span className="text-cyan-300">Improve.</span></p>
-                <p className="mt-3 text-sm leading-6 text-slate-400">Combining modern web development, Python and applied AI to build useful products.</p>
+                <p className="mt-2 text-2xl font-bold tracking-tight text-white sm:text-3xl">Build. Test. <span className="text-cyan-300">Improve.</span></p>
+                <p className="mt-2 text-sm leading-6 text-slate-400">Combining modern web development, Python and applied AI to build useful products.</p>
               </div>
               <div className="grid grid-cols-2 gap-2.5 sm:gap-3">
                 {[[ "01", "Frontend", "React · Next.js" ], [ "02", "Programming", "Python" ], [ "03", "Type-safe UI", "TypeScript" ], [ "04", "AI Projects", "Assistants · Tools" ]].map(([num, title, detail]) => (
@@ -68,7 +68,7 @@ export default function Home() {
                   </div>
                 ))}
               </div>
-              <div className="mt-4 flex items-center justify-between rounded-xl bg-cyan-400/10 px-3 py-3 sm:mt-5 sm:px-4">
+              <div className="mt-3 flex items-center justify-between rounded-xl bg-cyan-400/10 px-3 py-3 sm:mt-5 sm:px-4">
                 <span className="text-xs font-medium text-cyan-100">Founder · SK DEV TEAM</span>
                 <Sparkles size={17} className="text-cyan-300" />
               </div>
