@@ -3,8 +3,8 @@ import { ExternalLink } from "lucide-react";
 import Image from "next/image";
 
 export const metadata: Metadata = {
-  title: "Projects | Suhail Ahmed",
-  description: "Explore completed web apps, AI projects, school systems, e-commerce websites and Python applications built by Suhail Ahmed.",
+  title: "Projects & Case Studies | Suhail Ahmed Aamro",
+  description: "Explore 13 portfolio projects, selected case studies, technology stacks and live demos by Suhail Ahmed Aamro."
   openGraph: {
     title: "Projects | Suhail Ahmed",
     description: "Selected software projects with live demos and technology details.",
@@ -157,8 +157,8 @@ export default function Projects() {
             <h2 className="mt-3 text-3xl font-bold sm:text-4xl">How I approach real project work</h2>
             <p className="mt-4 leading-7 text-slate-300">A closer look at the problem space, implementation focus and user-facing capabilities of selected portfolio projects. Details are limited to the features represented in each project description.</p>
           </div>
-          <div className="grid gap-6 lg:grid-cols-3">
-            <article className="flex flex-col rounded-2xl border border-white/10 bg-white/[.04] p-6">
+          <div className="grid gap-6 lg:grid-cols-2 xl:grid-cols-4">
+            <article className="flex flex-col rounded-2xl border border-white/10 bg-white/[.04] p-6 transition duration-300 hover:-translate-y-1 hover:border-cyan-300/40 hover:bg-white/[.07]">
               <span className="text-xs font-semibold uppercase tracking-wider text-cyan-300">01 · Restaurant / Ordering</span>
               <h3 className="mt-3 text-xl font-bold">D-Pizza</h3>
               <p className="mt-3 text-sm leading-6 text-slate-300"><strong className="text-white">Project need:</strong> Give customers a simple way to explore restaurant menu categories and start an order without creating an account.</p>
@@ -166,7 +166,7 @@ export default function Projects() {
               <div className="mt-4 flex flex-wrap gap-2">{["Next.js","React","Sanity CMS","WhatsApp"].map((tag) => <span key={tag} className="rounded-full bg-white/10 px-2.5 py-1 text-xs text-cyan-100">{tag}</span>)}</div>
               <a href="https://www.d-pizza.shop/" target="_blank" rel="noopener noreferrer" className="mt-auto inline-flex items-center gap-2 pt-6 text-sm font-semibold text-cyan-300 hover:text-white">Explore live project <ExternalLink size={15}/></a>
             </article>
-            <article className="flex flex-col rounded-2xl border border-white/10 bg-white/[.04] p-6">
+            <article className="flex flex-col rounded-2xl border border-white/10 bg-white/[.04] p-6 transition duration-300 hover:-translate-y-1 hover:border-cyan-300/40 hover:bg-white/[.07]">
               <span className="text-xs font-semibold uppercase tracking-wider text-cyan-300">02 · Healthcare / Education</span>
               <h3 className="mt-3 text-xl font-bold">Aspire Health International</h3>
               <p className="mt-3 text-sm leading-6 text-slate-300"><strong className="text-white">Project need:</strong> Present nursing education, admissions and licensure preparation information in one digital platform.</p>
@@ -174,8 +174,16 @@ export default function Projects() {
               <div className="mt-4 flex flex-wrap gap-2">{["Next.js","TypeScript","Supabase","PostgreSQL","AI voice"].map((tag) => <span key={tag} className="rounded-full bg-white/10 px-2.5 py-1 text-xs text-cyan-100">{tag}</span>)}</div>
               <a href="https://aspire-health-international.vercel.app/" target="_blank" rel="noopener noreferrer" className="mt-auto inline-flex items-center gap-2 pt-6 text-sm font-semibold text-cyan-300 hover:text-white">Explore live project <ExternalLink size={15}/></a>
             </article>
-            <article className="flex flex-col rounded-2xl border border-white/10 bg-white/[.04] p-6">
-              <span className="text-xs font-semibold uppercase tracking-wider text-cyan-300">03 · School ERP</span>
+            <article className="flex flex-col rounded-2xl border border-white/10 bg-white/[.04] p-6 transition duration-300 hover:-translate-y-1 hover:border-cyan-300/40 hover:bg-white/[.07]">
+              <span className="text-xs font-semibold uppercase tracking-wider text-cyan-300">03 · Retail / E-Commerce</span>
+              <h3 className="mt-3 text-xl font-bold">SK Perfumes</h3>
+              <p className="mt-3 text-sm leading-6 text-slate-300"><strong className="text-white">Project need:</strong> Present a fragrance catalogue with a convenient shopping experience for customers.</p>
+              <p className="mt-3 text-sm leading-6 text-slate-300"><strong className="text-white">Implementation focus:</strong> Product details, persistent cart and wishlist, and WhatsApp checkout.</p>
+              <div className="mt-4 flex flex-wrap gap-2">{["React 19","TypeScript","Tailwind CSS","Vite","WhatsApp"].map((tag) => <span key={tag} className="rounded-full bg-white/10 px-2.5 py-1 text-xs text-cyan-100">{tag}</span>)}</div>
+              <a href="https://perfume-two-sigma.vercel.app/" target="_blank" rel="noopener noreferrer" className="mt-auto inline-flex items-center gap-2 pt-6 text-sm font-semibold text-cyan-300 hover:text-white">Explore live project <ExternalLink size={15}/></a>
+            </article>
+            <article className="flex flex-col rounded-2xl border border-white/10 bg-white/[.04] p-6 transition duration-300 hover:-translate-y-1 hover:border-cyan-300/40 hover:bg-white/[.07]">
+              <span className="text-xs font-semibold uppercase tracking-wider text-cyan-300">04 · School ERP</span>
               <h3 className="mt-3 text-xl font-bold">NPSD School ERP</h3>
               <p className="mt-3 text-sm leading-6 text-slate-300"><strong className="text-white">Project need:</strong> Organize school workflows for students, teachers and administrators through separate portals.</p>
               <p className="mt-3 text-sm leading-6 text-slate-300"><strong className="text-white">Implementation focus:</strong> Admissions, attendance, results, digital ID cards and role-based access across portal experiences.</p>
@@ -200,10 +208,10 @@ export default function Projects() {
           </div>
           <div className="grid gap-8 md:grid-cols-2 lg:grid-cols-3">
           {projects.map((project, index) => (
-            <article key={project.title} className="group flex h-full flex-col overflow-hidden rounded-2xl border bg-white shadow-sm transition-all duration-300 hover:-translate-y-1 hover:shadow-xl dark:border-gray-700 dark:bg-gray-800" style={{ animation: `fadeInUp .5s ease-out ${index * .04}s both` }}>
+            <article key={project.title} className="group flex h-full flex-col overflow-hidden rounded-2xl border border-slate-200 bg-white shadow-sm transition-all duration-300 hover:-translate-y-2 hover:border-cyan-300 hover:shadow-xl hover:shadow-cyan-950/10 dark:border-gray-700 dark:bg-gray-800" style={{ animation: `fadeInUp .5s ease-out ${index * .04}s both` }}>
               {project.image ? (
                 <div className="relative h-52 w-full overflow-hidden bg-gray-100 dark:bg-gray-700">
-                  <Image src={project.image} alt={`${project.title} project preview`} fill sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 33vw" className="object-cover transition-transform duration-500 group-hover:scale-105" />
+                  <Image src={project.image} alt={`${project.title} project preview`} fill sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 33vw" className="object-cover transition-transform duration-700 ease-out group-hover:scale-110" />
                 </div>
               ) : (
                 <div className="flex h-52 w-full items-center justify-center border-b border-dashed border-gray-300 bg-gray-50 text-sm text-gray-500 dark:border-gray-600 dark:bg-gray-900 dark:text-gray-400">
