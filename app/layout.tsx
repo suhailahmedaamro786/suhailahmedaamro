@@ -5,6 +5,7 @@ import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
 import { ThemeProvider } from "@/components/ThemeProvider";
 import WhatsAppFloat from "@/components/WhatsAppFloat";
+import ScrollMotion from "@/components/ScrollMotion";
 
 const inter = Inter({ subsets: ["latin"] });
 
@@ -77,7 +78,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         <ThemeProvider attribute="class" defaultTheme="system" enableSystem>
           <div className="flex min-h-screen flex-col">
             <Navbar />
-            <main id="main-content" className="flex-grow">{children}</main>
+            <main id="main-content" className="flex-grow"><ScrollMotion>{children}</ScrollMotion></main>
             <Footer />
             <WhatsAppFloat />
           </div>
