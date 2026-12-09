@@ -1,4 +1,12 @@
+import type { Metadata } from "next";
 import { Mail, Phone, MapPin, Briefcase, MessageCircle, ExternalLink } from "lucide-react";
+
+export const metadata: Metadata = {
+  title: "Contact | Suhail Ahmed Aamro",
+  description: "Contact Suhail Ahmed Aamro and SK DEV TEAM in Dadu, Pakistan about websites, software, e-commerce, dashboards and AI projects.",
+  alternates: { canonical: "/contact" },
+  openGraph: { title: "Contact Suhail Ahmed Aamro", description: "Get in touch about a software, web development or AI project.", url: "/contact", type: "website" },
+};
 
 const contactOptions = [
   {
@@ -19,7 +27,7 @@ const contactOptions = [
 
 export default function Contact() {
   return (
-    <main className="min-h-screen">
+    <div className="min-h-screen">
       <section className="section-padding relative overflow-hidden bg-gradient-to-br from-primary-50 via-white to-blue-50 dark:from-gray-950 dark:via-gray-900 dark:to-gray-800">
         <div className="container-custom relative mx-auto max-w-4xl text-center">
           <p className="mb-4 text-sm font-semibold uppercase tracking-[0.2em] text-primary-600 dark:text-primary-400">
@@ -110,6 +118,6 @@ export default function Contact() {
           </div>
         </div>
       </section>
-    </main>
+    </div>
   );
 }
