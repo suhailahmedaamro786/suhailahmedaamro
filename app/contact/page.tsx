@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import { Mail, Phone, MapPin, Briefcase, MessageCircle, ExternalLink } from "lucide-react";
 
 export const metadata: Metadata = {
-  title: "Contact | Suhail Ahmed Aamro",
+  title: "Contact",
   description: "Contact Suhail Ahmed Aamro and SK DEV TEAM in Dadu, Pakistan about websites, software, e-commerce, dashboards and AI projects.",
   alternates: { canonical: "/contact" },
   openGraph: { title: "Contact Suhail Ahmed Aamro", description: "Get in touch about a software, web development or AI project.", url: "/contact", type: "website" },
