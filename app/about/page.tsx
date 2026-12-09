@@ -107,6 +107,19 @@ export default function About() {
         </div>
       </section>
 
+      <section className="border-y border-white/10 bg-[#0b1220] px-5 py-16 sm:px-8 sm:py-20">
+        <div className="mx-auto grid max-w-6xl gap-8 lg:grid-cols-[.8fr_1.2fr] lg:items-center">
+          <div>
+            <p className="text-sm font-semibold uppercase tracking-[.2em] text-cyan-300">My approach</p>
+            <h2 className="mt-3 text-3xl font-bold sm:text-4xl">Learn through building. Improve through practice.</h2>
+          </div>
+          <div className="rounded-2xl border border-white/10 bg-white/[.035] p-6 sm:p-8">
+            <p className="leading-8 text-slate-300">I’m interested in creating technology that solves practical problems for people, schools and businesses. My journey combines a foundation in information technology with continuous hands-on learning in web development, Python and AI.</p>
+            <p className="mt-4 leading-8 text-slate-300">As the founder of SK DEV TEAM, I’m working toward building useful digital products, improving my engineering skills and growing through real project experience.</p>
+          </div>
+        </div>
+      </section>
+
       <section className="px-5 py-16 sm:px-8 sm:py-20">
         <div className="mx-auto grid max-w-6xl gap-8 lg:grid-cols-[.8fr_1.2fr]">
           <div>
@@ -139,10 +152,10 @@ export default function About() {
         <div className="mx-auto max-w-6xl">
           <div className="mb-10 flex flex-col justify-between gap-4 sm:flex-row sm:items-end">
             <div>
-              <p className="text-sm font-semibold uppercase tracking-[.2em] text-cyan-300">Verified learning record</p>
+              <p className="text-sm font-semibold uppercase tracking-[.2em] text-cyan-300">Professional learning</p>
               <h2 className="mt-3 text-3xl font-bold sm:text-4xl">Certifications & training</h2>
             </div>
-            <p className="max-w-xl text-sm leading-6 text-slate-400">Courses and programs completed across software development, cloud computing, data analytics, and artificial intelligence.</p>
+            <p className="max-w-xl text-sm leading-6 text-slate-400">Selected courses and training across software development, cloud computing, data analytics and artificial intelligence.</p>
           </div>
           <div className="grid gap-6 md:grid-cols-2">
             {certificates.map((group, groupIndex) => (
