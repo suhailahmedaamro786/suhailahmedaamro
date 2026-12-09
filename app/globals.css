@@ -135,34 +135,40 @@ nav a:focus-visible, nav button:focus-visible { border-radius: .5rem; }
 @media (prefers-reduced-motion: reduce) { nav { animation: none; } .project-card, .skill-card { will-change: auto; } }
 
 
-/* Site-wide motion system: scroll reveals, depth and responsive micro-interactions */
+
+/* Site-wide motion: restrained reveals and intentional interaction feedback */
 @keyframes portfolio-reveal {
-  from { opacity: 0; transform: translate3d(0, 24px, 0) scale(.99); filter: blur(3px); }
-  to { opacity: 1; transform: translate3d(0, 0, 0) scale(1); filter: blur(0); }
+  from { opacity: 0; transform: translate3d(0, 18px, 0); }
+  to { opacity: 1; transform: translate3d(0, 0, 0); }
 }
 @keyframes portfolio-page-in {
   from { opacity: 0; }
   to { opacity: 1; }
 }
-.motion-reveal { opacity: 0; transform: translate3d(0, 24px, 0); }
-.motion-reveal.motion-visible { animation: portfolio-reveal .72s cubic-bezier(.2,.7,.2,1) both; }
-main { animation: portfolio-page-in .45s ease-out both; }
-main section { scroll-margin-top: 5rem; }
-main article, main section a, footer a, main button { -webkit-tap-highlight-color: transparent; }
-main article, main section [class*="rounded-2xl"], main section [class*="rounded-xl"] {
-  transition: transform .3s cubic-bezier(.2,.7,.2,1), box-shadow .3s ease, border-color .3s ease, background-color .3s ease;
+.motion-reveal { opacity: 0; transform: translate3d(0, 18px, 0); }
+.motion-reveal.motion-visible { animation: portfolio-reveal .6s cubic-bezier(.2,.7,.2,1) both; }
+#main-content > main { animation: portfolio-page-in .35s ease-out both; }
+#main-content > main section { scroll-margin-top: 5rem; }
+#main-content > main article,
+#main-content > main section [class*="rounded-2xl"],
+#main-content > main section [class*="rounded-xl"] {
+  transition: transform .25s cubic-bezier(.2,.7,.2,1), box-shadow .25s ease, border-color .25s ease;
 }
-main article:hover { transform: translateY(-5px); }
-main section a:not([class*="inline"]) { transition: color .22s ease, transform .22s ease; }
-main section a[class*="rounded-"]:hover { transform: translateY(-2px); }
-main button:hover { transform: translateY(-1px); }
-main img { transition: transform .55s cubic-bezier(.2,.7,.2,1), filter .4s ease; }
-main a:hover img { transform: scale(1.035); }
-footer { animation: portfolio-page-in .7s ease-out both; }
+#main-content > main article:hover { transform: translateY(-3px); }
+#main-content > main section a[class*="rounded-"]:hover { transform: translateY(-2px); }
+#main-content > main button:hover { transform: translateY(-1px); }
+#main-content > main img { transition: transform .4s ease; }
+#main-content > main a:hover img { transform: scale(1.025); }
 @media (hover: none) {
-  main article:hover, main section a[class*="rounded-"]:hover, main button:hover { transform: none; }
+  #main-content > main article:hover,
+  #main-content > main section a[class*="rounded-"]:hover,
+  #main-content > main button:hover { transform: none; }
 }
 @media (prefers-reduced-motion: reduce) {
-  .motion-reveal, .motion-reveal.motion-visible, main, footer { opacity: 1 !important; animation: none !important; transform: none !important; filter: none !important; }
-  main article, main section [class*="rounded-2xl"], main section [class*="rounded-xl"], main img { transition: none !important; }
+  .motion-reveal, .motion-reveal.motion-visible,
+  #main-content > main, footer { opacity: 1 !important; animation: none !important; transform: none !important; }
+  #main-content > main article,
+  #main-content > main section [class*="rounded-2xl"],
+  #main-content > main section [class*="rounded-xl"],
+  #main-content > main img { transition: none !important; }
 }
